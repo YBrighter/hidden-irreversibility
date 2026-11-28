@@ -1,0 +1,52 @@
+{
+  "schema": "ans-formalization-supplement/1",
+  "repository": "YBrighter/hidden-irreversibility",
+  "base_commit": "eb8cfe895a19ddb7b58b123e7747e0164a1f830b",
+  "base_tree": "25505a8216c7e657e10f27d5a38a73e57fb6ccaa",
+  "paper": "paper/main.md",
+  "paper_record_ni": "ni:///sha-256;0EyT8cdUJGxAK2a79msQa8ulWuwtQnVF6bZKxAMd9Ho",
+  "paper_content_ni": "ni:///sha-256;Wvj-hxg12nIj8E3v2E0btJ8A3tRF1iwtziPtYE14zGo",
+  "projects": [
+    {
+      "task": "LF03",
+      "source_commit": "eb8cfe895a19ddb7b58b123e7747e0164a1f830b",
+      "paper": "paper/main.md",
+      "paper_sha256": "5af8fe871835da7223f04defd84d1bb49f00ded445d62c2dce23ed604d78cc6a",
+      "paper_content_ni": "ni:///sha-256;Wvj-hxg12nIj8E3v2E0btJ8A3tRF1iwtziPtYE14zGo",
+      "paper_record_ni": "ni:///sha-256;0EyT8cdUJGxAK2a79msQa8ulWuwtQnVF6bZKxAMd9Ho",
+      "lean_toolchain": "leanprover/lean4:v4.19.0",
+      "mathlib_commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+      "scope": "Theorem 5: positive discrete-time parity dilation and converse, plus emission rank and exact-equilibrium resource consequences of Theorem 2.",
+      "primary_declarations": [
+        "LF03.positive_parity_dilation",
+        "LF03.even_balance_reversible",
+        "LF03.Bridge.observed_parity_lower_bound",
+        "LF03.Bridge.observed_state_lower_bound"
+      ],
+      "module_order": [
+        "LF03",
+        "Resources",
+        "Bridge"
+      ],
+      "source_sha256": {
+        "LF03.lean": "ca6fb080817f2c6e5428b0ddfe603dd9224c580eaa7cefc1a94f4dda211844e5",
+        "Resources.lean": "a9f5e367b2dbdd037a0bcd25dd72e805b4e46e4b3afd8745bf87996e0925cdf5",
+        "Bridge.lean": "58e420dcae35ef5ed62975ed99ae2583c347bbe576d981ac2ad34f99b0063f87"
+      },
+      "source_line_count": 1359,
+      "author_compile_exit": 0,
+      "author_compile_wall_seconds": 14.651365,
+      "audited_declarations": 34,
+      "audit_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "original_project_archive_sha256": "377746a1e603141f26066b8dc859d2f611e2c793aa784ccceb120565cce9c622",
+      "evidence_note": "Original author build output; local paths normalized in author-compile.log. The Lean source bytes are unchanged. The public standalone Lake wrapper is a packaging adaptation, not a newly executed proof check.",
+      "rights": "MIT for project code; CC BY 4.0 for project-authored research documentation and evidence; upstream dependencies retain their licenses.",
+      "path": "parity-dilation"
+    }
+  ],
+  "scope": "Supplementary formal proof evidence for exact stated claims. Original manuscript, records, scientific reviews and catalog remain unchanged; this index does not transfer earlier review labels or assert full-paper formalization."
+}

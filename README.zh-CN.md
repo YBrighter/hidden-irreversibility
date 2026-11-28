@@ -1,5 +1,7 @@
 # 隐藏不可逆性与物理反演资源
 
+[Lean 形式化补充](formalization/README.md)——核心定理的机器可检查证明。
+
 反射铅笔、奇偶资源锐界与正概率平衡实现。
 
 [English](README.md) · [英文科学正文](paper/main.md) · [复现说明](REPRODUCE.md) · [文献](SOURCES.md) · [审查状态](REVIEW-STATUS.md)

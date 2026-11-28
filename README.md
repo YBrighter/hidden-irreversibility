@@ -1,5 +1,7 @@
 # Hidden Irreversibility and Physical Time-Reversal Resources
 
+[Lean formalization supplements](formalization/README.md) — machine-checked proofs of selected core results.
+
 Reflection pencils, sharp parity costs, and positive equilibrium realizations for stationary passive hidden Markov models.
 
 [中文说明](README.zh-CN.md) · [Scientific manuscript](paper/main.md) · [Reproduction](REPRODUCE.md) · [Sources](SOURCES.md) · [Review status](REVIEW-STATUS.md)

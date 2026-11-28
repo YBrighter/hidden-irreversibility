@@ -1,0 +1,86 @@
+UTC start: 2026-11-28T12:55:18.760462+00:00
+Command: bash run-check.sh <restored-environment>
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Lake version 5.0.0-6caaee8 (Lean version 4.19.0)
+== lean --trust=0 LF03.lean ==
+'LF03.first_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF03.reset_preserves_reflects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF03.reverse_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF03.even_balance_reversible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF03.exists_reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF03.reset_reversible_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF03.block_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF03.block_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF03.liftE_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF03.liftE_image_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF03.stationary_positive_of_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF03.positive_parity_dilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+LF03.positive_parity_dilation.{u_1, u_2} {S : Type u_1} {A : Type u_2} [Fintype S] [Fintype A] (P : Kernel S)
+  (π : S → ℝ) (E : Sensor S A) (hP : ∀ (i j : S), 0 < P i j) (hrows : RowSum P) (hπ : ∀ (i : S), 0 < π i)
+  (hn : Normalized π) (hs : Stationary π P) (he : SensorOK E) (hr : Reversible P E π) :
+  ∃ α,
+    0 < α ∧
+      α < 1 ∧
+        (∀ (i j : S), α * π j < P i j) ∧
+          RowSum (dilationKernel α P π) ∧
+            (∀ (x y : S ⊕ S), 0 < dilationKernel α P π x y) ∧
+              Stationary (liftπ π) (dilationKernel α P π) ∧
+                Normalized (liftπ π) ∧
+                  (∀ (x : S ⊕ S), 0 < liftπ π x) ∧
+                    SensorOK (liftE E) ∧
+                      (∀ (i : S), liftπ π (Sum.inl i) = π i / 2 ∧ liftπ π (Sum.inr i) = π i / 2) ∧
+                        (∀ (i : S) (a : A), liftE E (Sum.inl i) a = E i a ∧ liftE E (Sum.inr i) a = E i a) ∧
+                          Fintype.card (S ⊕ S) = 2 * Fintype.card S ∧
+                            (∀ (i : S), (copySwap S) (Sum.inl i) = Sum.inr i ∧ (copySwap S) (Sum.inr i) = Sum.inl i) ∧
+                              (∀ (x : S ⊕ S), (copySwap S) ((copySwap S) x) = x ∧ (copySwap S) x ≠ x) ∧
+                                (∀ (x : S ⊕ S), liftπ π ((copySwap S) x) = liftπ π x) ∧
+                                  (∀ (x : S ⊕ S) (a : A), liftE E ((copySwap S) x) a = liftE E x a) ∧
+                                    GeneralBalance (liftπ π) (dilationKernel α P π) (copySwap S) ∧
+                                      emissionRank (liftE E) = emissionRank E ∧
+                                        matrixImageRank (liftE E) = matrixImageRank E ∧
+                                          ∀ (w : List A),
+                                            prob (dilationKernel α P π) (liftE E) (liftπ π) w = prob P E π w
+LF03.even_balance_reversible.{u_1, u_2} {S : Type u_1} {A : Type u_2} [Fintype S] (π : S → ℝ) (P : Kernel S)
+  (E : Sensor S A) (θ : S ≃ S) (hP : RowSum P) (hθπ : ∀ (i : S), π (θ i) = π i)
+  (hE : ∀ (i : S) (a : A), E (θ i) a = E i a) (hbal : GeneralBalance π P θ) : Reversible P E π
+'LF03.selected_cylinder_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF03.word_hankel_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF03.dilation_ordinary_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF03.dilation_tv_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+== lean --trust=0 Resources.lean ==
+'LF03.Resources.gram_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF03.Resources.probe_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF03.Resources.probe_isotropic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF03.Resources.pair_representative' depends on axioms: [propext, Quot.sound]
+'LF03.Resources.parity_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF03.Resources.positive_index_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF03.Resources.state_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+== lean --trust=0 Bridge.lean ==
+'LF03.Bridge.adj_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF03.Bridge.past_probe_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF03.Bridge.midpoint_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF03.Bridge.observedCross_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF03.Bridge.equilibrium_raw_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF03.Bridge.equilibrium_C_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF03.Bridge.equilibrium_J_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF03.Bridge.hmm_parity_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF03.Bridge.hmm_state_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF03.Bridge.observed_parity_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF03.Bridge.observed_state_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+LF03.Bridge.observed_parity_lower_bound.{u_1, u_2, u_3} {S : Type u_1} {A : Type u_2} {I : Type u_3} [Fintype S]
+  [Fintype A] [Fintype I] [LinearOrder S] (π : S → ℝ) (P : Kernel S) (E : Sensor S A) (θ : S ≃ S)
+  (hθ : ∀ (x : S), θ (θ x) = x) (hp : ∀ (x : S), 0 < π x) (hs : Stationary π P) (he : SensorOK E)
+  (hθπ : ∀ (x : S), π (θ x) = π x) (hE : ∀ (x : S) (a : A), E (θ x) a = E x a) (hbal : GeneralBalance π P θ) (k : ℕ)
+  (g : I → (Fin k → A) → ℝ) (h : A → ℝ) (hC : (observedCross π P E k g g fun x => 1) = 0)
+  (hJ : Function.Injective ⇑(observedCross π P E k g g h).mulVecLin) : Fintype.card I ≤ Resources.pairCount θ
+LF03.Bridge.observed_state_lower_bound.{u_1, u_2, u_3, u_4} {S : Type u_1} {A : Type u_2} {I : Type u_3} {J : Type u_4}
+  [Fintype S] [Fintype A] [Fintype I] [Fintype J] [LinearOrder S] (π : S → ℝ) (P : Kernel S) (E : Sensor S A)
+  (θ : S ≃ S) (hθ : ∀ (x : S), θ (θ x) = x) (hp : ∀ (x : S), 0 < π x) (hs : Stationary π P) (he : SensorOK E)
+  (hθπ : ∀ (x : S), π (θ x) = π x) (hE : ∀ (x : S) (a : A), E (θ x) a = E x a) (hbal : GeneralBalance π P θ) (k : ℕ)
+  (g : I → (Fin k → A) → ℝ) (g' : J → (Fin k → A) → ℝ) (h : A → ℝ) (hC : (observedCross π P E k g g fun x => 1) = 0)
+  (hJ : Function.Injective ⇑(observedCross π P E k g g h).mulVecLin)
+  (hG : Resources.PosDefGram (observedCross π P E k g' g' fun x => 1))
+  (horth : (observedCross π P E k g g' fun x => 1) = 0) : 2 * Fintype.card I + Fintype.card J ≤ Fintype.card S
+
+Exit status: 0
+Elapsed wall seconds: 14.651365
