@@ -1,0 +1,28 @@
+{
+  "body": {
+    "content": "ni:///sha-256;ddzD3n-LtuxEh0qHHEfhanBCKcuJa39ygNDbJzQIUbw",
+    "mediaType": "application/json",
+    "scope": "有限 k、n、所选 gaps/words；不代替一般证明",
+    "source": {
+      "access": "available",
+      "locator": "research/check_results.json"
+    },
+    "title": "独立有理数检查与浮点诊断"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;ddzD3n-LtuxEh0qHHEfhanBCKcuJa39ygNDbJzQIUbw",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;dgNTtiIAG2gy3TSmpFtmIbSDeYcWMNPYvPL0wz07ofI",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;qPudh5hxDilEkF6GQCMd_9Fddf7WJ9zDb_SMwhG7CGI",
+      "kind": "record"
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "entry": [
+    {
+      "id": "ni:///sha-256;_JVb2Vzc0-YsrR3QQnqSkSX9kwT_L5SnFSN5o9JpGZQ",
+      "kind": "asset",
+      "name": "P10-C01-r1-reflection-pencil",
+      "title": "反射矩阵铅笔与奇偶交换资源—路径KL联合下界"
+    },
+    {
+      "id": "ni:///sha-256;KI-nL88ycglE8zVAXAebbzG6SPRSE_rN2p4tYd5J6eU",
+      "kind": "asset",
+      "name": "P10-C01-r1-sharp-noisy-reversible-family",
+      "title": "带噪全轨迹可逆族：奇偶资源锐界及参考判别指数"
+    },
+    {
+      "id": "ni:///sha-256;nONoxrHUyvvtUUJjZrQmMRBWDwhlivzhNwBJuYOgIwY",
+      "kind": "asset",
+      "name": "P10-C01-r1-positive-parity-equilibrium-dilation",
+      "title": "正概率可逆输出的精确奇偶平衡倍增实现"
+    },
+    {
+      "id": "ni:///sha-256;r59i7QU27QTjkA5qwG_eutOcEq7YIdU1ZoRcktKDuBY",
+      "kind": "asset",
+      "name": "P10-C01-r1-experimental-contract",
+      "title": "观测、物理反演、详细平衡与统计实验契约"
+    },
+    {
+      "id": "ni:///sha-256;qPudh5hxDilEkF6GQCMd_9Fddf7WJ9zDb_SMwhG7CGI",
+      "kind": "method",
+      "name": "P10-C01-r1-reflection-method",
+      "title": "反射矩阵铅笔及重置构造独立验证方法"
+    },
+    {
+      "id": "ni:///sha-256;JB9pLOymITlQPOm3iXBfe-_oIsnAcsfstQaHkVBJ23o",
+      "kind": "asset",
+      "name": "P10-C01-r1-independent-computational-evidence",
+      "title": "独立有理数检查与浮点诊断"
+    },
+    {
+      "id": "ni:///sha-256;heNakhwj2QhCBRuxAkR7Cm5rU0csAoFkrJktWrdJQBg",
+      "kind": "asset",
+      "name": "P10-D01-independent-theorem-proof-map",
+      "title": "D01 三核心目标独立定理—假设—证明映射及CT补严"
+    },
+    {
+      "id": "ni:///sha-256;IlQGJ6bbyIZC6MrA9RvWYiQUv0vGM3zDpapICk_xXe4",
+      "kind": "asset",
+      "name": "P10-D01-signed-center-nuclear-norm-certificate",
+      "title": "签名中点核范数证书及k=3普通反演架构无关锐阶"
+    },
+    {
+      "id": "ni:///sha-256;uxWO9X-4j7wcFFKgzVzNN2sNPGxW3vbBd1ZTqcdObSU",
+      "kind": "relation",
+      "name": "P10-D01-increment-supplements-pencil",
+      "title": "increment-supplements-pencil"
+    },
+    {
+      "id": "ni:///sha-256;-PxztCmsoZ9tSx7bKscW-k_XPFSw0mINxvY89eCrd3A",
+      "kind": "relation",
+      "name": "P10-D01-increment-supplements-family",
+      "title": "increment-supplements-family"
+    },
+    {
+      "id": "ni:///sha-256;nqxmG-ETSFhfIyWh4rjTcWJS4HPTpnouXWIaABHHpiQ",
+      "kind": "relation",
+      "name": "P10-D01-CT-proof-supplement",
+      "title": "CT-proof-supplement"
+    },
+    {
+      "id": "ni:///sha-256;0EyT8cdUJGxAK2a79msQa8ulWuwtQnVF6bZKxAMd9Ho",
+      "kind": "asset",
+      "name": "R03-main",
+      "title": "Hidden Irreversibility and Physical Time-Reversal Resources"
+    },
+    {
+      "id": "ni:///sha-256;bk92YYfIaKWa5yxb9LC9d1dNCRjFL79ijwuLWdt2HdQ",
+      "kind": "asset",
+      "name": "R03-appendix",
+      "title": "Signed-center nuclear norm certificate"
+    },
+    {
+      "id": "ni:///sha-256;ktqLgoQIgiBVs9VatYJeC2rJWtI_sCQnhAOuwePD-Xc",
+      "kind": "method",
+      "name": "R03-replay-method",
+      "title": "R03 exact source-check replay"
+    }
+  ],
+  "locators": {
+    "ni:///sha-256;-PxztCmsoZ9tSx7bKscW-k_XPFSw0mINxvY89eCrd3A": {
+      "kind": "record",
+      "path": "objects/f8fc73b429aca19f6d4b1edb2ac716fa4fd73c54b0d2620dc6f63cf5e0ab7770"
+    },
+    "ni:///sha-256;0EyT8cdUJGxAK2a79msQa8ulWuwtQnVF6bZKxAMd9Ho": {
+      "kind": "record",
+      "path": "objects/d04c93f1c754246c402b66bbf66b106bcba55aec2d427545e9b64ac4031df47a"
+    },
+    "ni:///sha-256;286aT5JFYi7R5D8s9vKquRG3m1_j9JPTI45DsmNJe3E": {
+      "kind": "bytes",
+      "path": "objects/dbce9a4f9245622ed1e43f2cf6f2aab911b79b5fe3f493d3238e43b263497b71"
+    },
+    "ni:///sha-256;2J8Yuse9nQ1ebNveAYWpcbpc78XjpGj-QPMj2TN4IGw": {
+      "kind": "bytes",
+      "path": "objects/d89f18bac7bd9d0d5e6cdbde0185a971ba5cefc5e3a468fe40f323d93378206c"
+    },
+    "ni:///sha-256;76FSf5nVMBUZApE9GyHkDUWjOmxad3kXEd8CsHQW75o": {
+      "kind": "bytes",
+      "path": "objects/efa1527f99d530151902913d1b21e40d45a33a6c5a77791711df02b07416ef9a"
+    },
+    "ni:///sha-256;9zCOW2DqYmA7RY2l-tu1VhS0b7tNCDIA-izJhDCFzu8": {
+      "kind": "bytes",
+      "path": "objects/f7308e5b60ea62603b458da5fadbb55614b46fbb4d083200fa2cc9843085ceef"
+    },
+    "ni:///sha-256;A1kAr-qUA6u-SLxLNOe4NRxwRjv8raJ5hrKHY3A4G10": {
+      "kind": "bytes",
+      "path": "objects/035900afea9403abbe48bc4b34e7b8351c70463bfcada27986b2876370381b5d"
+    },
+    "ni:///sha-256;AL-a9lLzOKwavUPf41oVNN9Sb_-eZaGfZksAsZIe3Fs": {
+      "kind": "bytes",
+      "path": "objects/00bf9af652f338ac1abd43dfe35a1534df526fff9e65a19f664b00b1921edc5b"
+    },
+    "ni:///sha-256;C9t4s6eztad63QPvNADLrjrnPEsbqxpAnqRiCqCr50Y": {
+      "kind": "bytes",
+      "path": "objects/0bdb78b3a7b3b5a77add03ef3400cbae3ae73c4b1bab1a409ea4620aa0abe746"
+    },
+    "ni:///sha-256;GSKaPIPseniSP6tlddkgLKtzK0p6G0IbSZNfV5VD1mk": {
+      "kind": "bytes",
+      "path": "objects/19229a3c83ec7a78923fab6575d9202cab732b4a7a1b421b49935f579543d669"
+    },
+    "ni:///sha-256;IlQGJ6bbyIZC6MrA9RvWYiQUv0vGM3zDpapICk_xXe4": {
+      "kind": "record",
+      "path": "objects/22540627a6dbc88642e8cac0f51bd6622414bf4bc6337cc3a5aa480a4ff15dee"
+    },
+    "ni:///sha-256;JB9pLOymITlQPOm3iXBfe-_oIsnAcsfstQaHkVBJ23o": {
+      "kind": "record",
+      "path": "objects/241f692ceca62139503ce9b789705f7befe822c9c072c7ecb50687915049db7a"
+    },
+    "ni:///sha-256;KI-nL88ycglE8zVAXAebbzG6SPRSE_rN2p4tYd5J6eU": {
+      "kind": "record",
+      "path": "objects/288fa72fcf32720944f335405c079b6f31ba48f45213facdda9e2d61de49e9e5"
+    },
+    "ni:///sha-256;NGgh08Udq3ecJAyWoZzvkIc7vtJGcYkQeXOAzXFu2ag": {
+      "kind": "bytes",
+      "path": "objects/346821d3c51dab779c240c96a19cef90873bbed246718910797380cd716ed9a8"
+    },
+    "ni:///sha-256;P0C48vGyV0wjCJA7ZoEwVOMNhPmFm1R-mw5331dAsQI": {
+      "kind": "bytes",
+      "path": "objects/3f40b8f2f1b2574c2308903b66813054e30d84f9859b547e9b0e77df5740b102"
+    },
+    "ni:///sha-256;P650n-9Y_vwKusuYnM1X3OWys3aUGLjmJEnnTDqdjRA": {
+      "kind": "bytes",
+      "path": "objects/3fae749fef58fefc0abacb989ccd57dce5b2b3769418b8e62449e74c3a9d8d10"
+    },
+    "ni:///sha-256;Wvj-hxg12nIj8E3v2E0btJ8A3tRF1iwtziPtYE14zGo": {
+      "kind": "bytes",
+      "path": "objects/5af8fe871835da7223f04defd84d1bb49f00ded445d62c2dce23ed604d78cc6a"
+    },
+    "ni:///sha-256;ZOsNQ6ZbrppRTdxo6FB4ewFV6tEcAzOLQTYzPDjkuSQ": {
+      "kind": "bytes",
+      "path": "objects/64eb0d43a65bae9a514ddc68e850787b0155ead11c03338b4136333c38e4b924"
+    },
+    "ni:///sha-256;_JVb2Vzc0-YsrR3QQnqSkSX9kwT_L5SnFSN5o9JpGZQ": {
+      "kind": "record",
+      "path": "objects/fc955bd95cdcd3e62cad1dd0427a929125fd9304ff2f94a7152379a3d2691994"
+    },
+    "ni:///sha-256;bk92YYfIaKWa5yxb9LC9d1dNCRjFL79ijwuLWdt2HdQ": {
+      "kind": "record",
+      "path": "objects/6e4f766187c868a59ae72c5bf4b0bd77574d0918c52fbf628f0b8b59db761dd4"
+    },
+    "ni:///sha-256;ddzD3n-LtuxEh0qHHEfhanBCKcuJa39ygNDbJzQIUbw": {
+      "kind": "bytes",
+      "path": "objects/75dcc3de7f8bb6ec44874a871c47e16a704229cb896b7f7280d0db27340851bc"
+    },
+    "ni:///sha-256;dgNTtiIAG2gy3TSmpFtmIbSDeYcWMNPYvPL0wz07ofI": {
+      "kind": "bytes",
+      "path": "objects/760353b622001b6832dd34a6a45b6621b48379871630d3d8bcf2f4c33d3ba1f2"
+    },
+    "ni:///sha-256;f3EvFihmhDFAHFR6daK29NKEwTu17YjrWtqJms_L9h8": {
+      "kind": "bytes",
+      "path": "objects/7f712f1628668431401c547a75a2b6f4d284c13bb5ed88eb5ada899acfcbf61f"
+    },
+    "ni:///sha-256;heNakhwj2QhCBRuxAkR7Cm5rU0csAoFkrJktWrdJQBg": {
+      "kind": "record",
+      "path": "objects/85e35a921c23d90842051bb102447b0a6e6b53472c028164ac992d5ab7494018"
+    },
+    "ni:///sha-256;ktqLgoQIgiBVs9VatYJeC2rJWtI_sCQnhAOuwePD-Xc": {
+      "kind": "record",
+      "path": "objects/92da8b828408822055b3d55ab5825e0b6ac95ad23fb024278403aec1e3c3f977"
+    },
+    "ni:///sha-256;nONoxrHUyvvtUUJjZrQmMRBWDwhlivzhNwBJuYOgIwY": {
+      "kind": "record",
+      "path": "objects/9ce368c6b1d4cafbed51426366b4263110560f08658afce1370049b983a02306"
+    },
+    "ni:///sha-256;nqxmG-ETSFhfIyWh4rjTcWJS4HPTpnouXWIaABHHpiQ": {
+      "kind": "record",
+      "path": "objects/9eac661be11348585f2325a1e2b8d3716252e073d3a67a2e5d621a0011c7a624"
+    },
+    "ni:///sha-256;qPudh5hxDilEkF6GQCMd_9Fddf7WJ9zDb_SMwhG7CGI": {
+      "kind": "record",
+      "path": "objects/a8fb9d8798710e2944905e8640231dffd15d75fed627dcc36ff48cc211bb0862"
+    },
+    "ni:///sha-256;r59i7QU27QTjkA5qwG_eutOcEq7YIdU1ZoRcktKDuBY": {
+      "kind": "record",
+      "path": "objects/af9f62ed0536ed04e3900e6ac06fdebad39c12aed821d53566845c92d283b816"
+    },
+    "ni:///sha-256;uxWO9X-4j7wcFFKgzVzNN2sNPGxW3vbBd1ZTqcdObSU": {
+      "kind": "record",
+      "path": "objects/bb158ef57fb88fbc1c1452a0cd5ccd376b0d3c6c56def6c1775653a9c74e6d25"
+    },
+    "ni:///sha-256;vk8GIofwVhfGRrCP4VR1wwq1e7SlMfjDJ0AbxRAtFs8": {
+      "kind": "bytes",
+      "path": "objects/be4f062287f05617c646b08fe15475c30ab57bb4a531f8c327401bc5102d16cf"
+    },
+    "ni:///sha-256;wOdokX7lOXO6DvyhvdWesZb6wUuaCiVSrrjv5Xq2WoI": {
+      "kind": "bytes",
+      "path": "objects/c0e768917ee53973ba0efca1bdd59eb196fac14b9a0a2552aeb8efe57ab65a82"
+    },
+    "ni:///sha-256;wfqQ1iam9dEM7sCGdBsSaWYGkje5jjvhuFWVtcQdfKI": {
+      "kind": "bytes",
+      "path": "objects/c1fa90d626a6f5d10ceec086741b126966069237b98e3be1b85595b5c41d7ca2"
+    }
+  }
+}

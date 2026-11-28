@@ -1,0 +1,27 @@
+{
+  "abstract_zh": "联合反射铅笔约束隐藏反演相对熵率与奇偶资源；带噪全律可逆族达到2k−2状态和k−2交换对的广义平衡锐界；正概率倍增保持全观察律和时钟。",
+  "description": "Reflection pencils, sharp hidden parity/state costs, and positive same-clock equilibrium dilations for passive hidden Markov models.",
+  "license": "MIT (project code); CC BY 4.0 (authorized project text/records/evidence); see LICENSE.md",
+  "planned_repo_slug": "YBrighter/hidden-irreversibility",
+  "project": "New Science Movement, P10-R03",
+  "public_manuscript_NI": "ni:///sha-256;0EyT8cdUJGxAK2a79msQa8ulWuwtQnVF6bZKxAMd9Ho",
+  "status": "public-release-v1",
+  "subtitle": "Reflection pencils, sharp parity costs, and positive equilibrium realizations",
+  "title": "Hidden Irreversibility and Physical Time-Reversal Resources",
+  "title_zh": "隐藏不可逆性与物理反演资源",
+  "topics": [
+    "hidden-markov-models",
+    "time-reversal",
+    "reflection-positivity",
+    "detailed-balance",
+    "stochastic-thermodynamics",
+    "entropy-production",
+    "relative-entropy",
+    "equilibrium-realization",
+    "predictive-rank",
+    "mathematical-physics",
+    "parity",
+    "markov-chains"
+  ],
+  "visibility": "public release selection v1"
+}

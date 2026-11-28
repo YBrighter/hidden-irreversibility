@@ -1,0 +1,20 @@
+{
+  "body": {
+    "content": "ni:///sha-256;f3EvFihmhDFAHFR6daK29NKEwTu17YjrWtqJms_L9h8",
+    "mediaType": "text/markdown",
+    "scope": "有限平稳被动状态发射实验及明确的分离反例",
+    "source": {
+      "access": "available",
+      "locator": "research/contract.md"
+    },
+    "title": "观测、物理反演、详细平衡与统计实验契约"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;f3EvFihmhDFAHFR6daK29NKEwTu17YjrWtqJms_L9h8",
+      "kind": "bytes"
+    }
+  ]
+}

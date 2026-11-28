@@ -1,0 +1,24 @@
+{
+  "body": {
+    "content": "ni:///sha-256;2J8Yuse9nQ1ebNveAYWpcbpc78XjpGj-QPMj2TN4IGw",
+    "mediaType": "text/markdown",
+    "scope": "有限正概率平稳被动状态发射；连续时间扩展限定正率；不识别实际物理反演",
+    "source": {
+      "access": "available",
+      "locator": "research/dilation.md"
+    },
+    "title": "正概率可逆输出的精确奇偶平衡倍增实现"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;2J8Yuse9nQ1ebNveAYWpcbpc78XjpGj-QPMj2TN4IGw",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;r59i7QU27QTjkA5qwG_eutOcEq7YIdU1ZoRcktKDuBY",
+      "kind": "record"
+    }
+  ]
+}

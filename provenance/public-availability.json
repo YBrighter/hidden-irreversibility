@@ -1,0 +1,89 @@
+{
+  "format": "P10-public-selection/1",
+  "historical_objects": {
+    "ni:///sha-256;4H1aBcwDerPoOnNlW47Uw7uNTVxJw4_4O72BfPe-iwA": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;YIiSu1yO8-hMpFs-oA32DjeX-pus694b5G5Ioo4bTrg"
+      ],
+      "path": "objects/e07d5a05cc037ab3e83a73655b8ed4c3bb8d4d5c49c38ff83bbd817cf7be8b00",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;55DCMtOinQzj5qVzwgQOy6GKIa50BbYlZxZ-8EJroho": {
+      "kind": "bytes",
+      "status": "restricted"
+    },
+    "ni:///sha-256;ICRpqIDhWXEwYz5ajVX9BShaM3UVnvE0OW1QJVaL3hM": {
+      "kind": "record",
+      "status": "restricted"
+    },
+    "ni:///sha-256;YIiSu1yO8-hMpFs-oA32DjeX-pus694b5G5Ioo4bTrg": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;zNz7Zf7YrabXRqFMkn-d2p2QSNF1A1D5rDyPdQB0FF0"
+      ],
+      "path": "objects/608892bb5c8ef3e84ca45b3ea00df60e3797fa9bacebde1be46e48a28e1b4eb8",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;_Hgi-D1yppB_lVW6KXAPbbHISxJb2FG80be-fWYt8VI": {
+      "kind": "bytes",
+      "status": "restricted"
+    },
+    "ni:///sha-256;nJgYdru1fqXSEFgv5771Ta8b4SWuQPPPiLVJD8edpXc": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;YIiSu1yO8-hMpFs-oA32DjeX-pus694b5G5Ioo4bTrg",
+        "ni:///sha-256;zNz7Zf7YrabXRqFMkn-d2p2QSNF1A1D5rDyPdQB0FF0"
+      ],
+      "path": "objects/9c981876bbb57ea5d210582fe7bef54daf1be125ae40f3cf88b5490fc79da577",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;oyh0mmVlgTO_MEENJEZqPQSecShIjNHZx4HJPSw04rs": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;YIiSu1yO8-hMpFs-oA32DjeX-pus694b5G5Ioo4bTrg",
+        "ni:///sha-256;zNz7Zf7YrabXRqFMkn-d2p2QSNF1A1D5rDyPdQB0FF0"
+      ],
+      "path": "objects/a328749a65658133bf30410d24466a3d049e7128488cd1d9c781c93d2c34e2bb",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;rJkzDZxDhQc9i_30OImv0CtJpy5zEcGbCDI3uRmj1NA": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;YIiSu1yO8-hMpFs-oA32DjeX-pus694b5G5Ioo4bTrg",
+        "ni:///sha-256;zNz7Zf7YrabXRqFMkn-d2p2QSNF1A1D5rDyPdQB0FF0"
+      ],
+      "path": "objects/ac99330d9c4385073d8bfdf43889afd02b49a72e7311c19b083237b919a3d4d0",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;zNz7Zf7YrabXRqFMkn-d2p2QSNF1A1D5rDyPdQB0FF0": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;_Hgi-D1yppB_lVW6KXAPbbHISxJb2FG80be-fWYt8VI"
+      ],
+      "path": "objects/ccdcfb65fed8ada6d746a14c927f9dda9d9048d1750350f9ac3c8f750074145d",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;zgrgoz7HxDLFyje5vUDB_mReANF6hwwoxMSF7a4WjeA": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;nJgYdru1fqXSEFgv5771Ta8b4SWuQPPPiLVJD8edpXc",
+        "ni:///sha-256;oyh0mmVlgTO_MEENJEZqPQSecShIjNHZx4HJPSw04rs",
+        "ni:///sha-256;rJkzDZxDhQc9i_30OImv0CtJpy5zEcGbCDI3uRmj1NA"
+      ],
+      "path": "objects/ce0ae0a33ec7c432c5ca37b9bd40c1fe645e00d17a870c28c4c485edae168de0",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    }
+  },
+  "historical_review_index": null,
+  "manuscript": {
+    "content_ni": "ni:///sha-256;Wvj-hxg12nIj8E3v2E0btJ8A3tRF1iwtziPtYE14zGo",
+    "original_editorial_record_ni": "ni:///sha-256;0EyT8cdUJGxAK2a79msQa8ulWuwtQnVF6bZKxAMd9Ho",
+    "path": "paper/main.md",
+    "public_record_ni": "ni:///sha-256;0EyT8cdUJGxAK2a79msQa8ulWuwtQnVF6bZKxAMd9Ho"
+  },
+  "scope": "Original scientific and review bytes kept where cleared for public distribution; private administrative records withheld. The live catalog is closed. Historical objects may refer to unavailable dependencies; they do not constitute a closed public review graph. Original reviews do not transfer to editorial or public records.",
+  "source_candidate_catalog_sha256": "7fdc8abd3d29da90666d5af78b50d3b8d488f12c21723b65d547cd24d5f3a68e",
+  "source_candidate_commit": "b20b0f33903ed4d0deb9f64913d4dded9654cde8",
+  "withheld_objects_count": 3
+}

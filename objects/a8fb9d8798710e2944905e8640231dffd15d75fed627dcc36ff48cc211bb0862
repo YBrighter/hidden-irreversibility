@@ -1,0 +1,27 @@
+{
+  "body": {
+    "capabilities": [
+      "conditional Markov factorization",
+      "indefinite form inertia",
+      "exact rational computation",
+      "renewal predictor estimate"
+    ],
+    "input": "Exact model/law and explicit parity/observation contract.",
+    "output": "Scoped proofs, rational checks and labeled floating diagnostics.",
+    "scope": "有限平稳 HMM；只运行本轮独立程序",
+    "skill": "ni:///sha-256;NGgh08Udq3ecJAyWoZzvkIc7vtJGcYkQeXOAzXFu2ag",
+    "title": "反射矩阵铅笔及重置构造独立验证方法"
+  },
+  "kind": "method",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;286aT5JFYi7R5D8s9vKquRG3m1_j9JPTI45DsmNJe3E",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;NGgh08Udq3ecJAyWoZzvkIc7vtJGcYkQeXOAzXFu2ag",
+      "kind": "bytes"
+    }
+  ]
+}

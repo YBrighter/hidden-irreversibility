@@ -1,0 +1,32 @@
+{
+  "body": {
+    "content": "ni:///sha-256;76FSf5nVMBUZApE9GyHkDUWjOmxad3kXEd8CsHQW75o",
+    "mediaType": "text/markdown",
+    "scope": "同一被动偶传感器与反演契约；有限平稳DT/CT；对部分奇偶预算补充，不宣称最优常数或优先权",
+    "source": {
+      "access": "available",
+      "locator": "research/increment.md"
+    },
+    "title": "签名中点核范数证书及k=3普通反演架构无关锐阶"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;76FSf5nVMBUZApE9GyHkDUWjOmxad3kXEd8CsHQW75o",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;KI-nL88ycglE8zVAXAebbzG6SPRSE_rN2p4tYd5J6eU",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;_JVb2Vzc0-YsrR3QQnqSkSX9kwT_L5SnFSN5o9JpGZQ",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;heNakhwj2QhCBRuxAkR7Cm5rU0csAoFkrJktWrdJQBg",
+      "kind": "record"
+    }
+  ]
+}

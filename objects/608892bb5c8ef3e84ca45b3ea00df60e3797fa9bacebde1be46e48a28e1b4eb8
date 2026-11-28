@@ -1,0 +1,24 @@
+{
+  "body": {
+    "content": "ni:///sha-256;wfqQ1iam9dEM7sCGdBsSaWYGkje5jjvhuFWVtcQdfKI",
+    "mediaType": "application/json",
+    "scope": "4911 selected moments, 1022 words, 518 selected gap cylinders, 1800 floating diagnostics; finite evidence",
+    "source": {
+      "access": "available",
+      "locator": "research/check_results.json"
+    },
+    "title": "D01 新编有理数复算与浮点诊断"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;wfqQ1iam9dEM7sCGdBsSaWYGkje5jjvhuFWVtcQdfKI",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;zNz7Zf7YrabXRqFMkn-d2p2QSNF1A1D5rDyPdQB0FF0",
+      "kind": "record"
+    }
+  ]
+}

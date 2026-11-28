@@ -1,0 +1,23 @@
+{
+  "body": {
+    "evidence": [
+      "ni:///sha-256;IlQGJ6bbyIZC6MrA9RvWYiQUv0vGM3zDpapICk_xXe4"
+    ],
+    "object": "ni:///sha-256;_JVb2Vzc0-YsrR3QQnqSkSX9kwT_L5SnFSN5o9JpGZQ",
+    "predicate": "supplements",
+    "scope": "Same contract, nuclear norm and signed tails improve low-parity weak signal bound; not all-p dominance.",
+    "subject": "ni:///sha-256;IlQGJ6bbyIZC6MrA9RvWYiQUv0vGM3zDpapICk_xXe4"
+  },
+  "kind": "relation",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;IlQGJ6bbyIZC6MrA9RvWYiQUv0vGM3zDpapICk_xXe4",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;_JVb2Vzc0-YsrR3QQnqSkSX9kwT_L5SnFSN5o9JpGZQ",
+      "kind": "record"
+    }
+  ]
+}

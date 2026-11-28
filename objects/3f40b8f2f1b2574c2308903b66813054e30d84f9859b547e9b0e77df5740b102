@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "NI": "ni:///sha-256;dgNTtiIAG2gy3TSmpFtmIbSDeYcWMNPYvPL0wz07ofI",
+      "path": "evidence/original/C01-r1/check.log",
+      "sha256": "760353b622001b6832dd34a6a45b6621b48379871630d3d8bcf2f4c33d3ba1f2"
+    },
+    {
+      "NI": "ni:///sha-256;ddzD3n-LtuxEh0qHHEfhanBCKcuJa39ygNDbJzQIUbw",
+      "path": "evidence/original/C01-r1/check_results.json",
+      "sha256": "75dcc3de7f8bb6ec44874a871c47e16a704229cb896b7f7280d0db27340851bc"
+    },
+    {
+      "NI": "ni:///sha-256;dgNTtiIAG2gy3TSmpFtmIbSDeYcWMNPYvPL0wz07ofI",
+      "path": "evidence/replay/C01-r1/check.log",
+      "sha256": "760353b622001b6832dd34a6a45b6621b48379871630d3d8bcf2f4c33d3ba1f2"
+    },
+    {
+      "NI": "ni:///sha-256;ddzD3n-LtuxEh0qHHEfhanBCKcuJa39ygNDbJzQIUbw",
+      "path": "evidence/replay/C01-r1/check_results.json",
+      "sha256": "75dcc3de7f8bb6ec44874a871c47e16a704229cb896b7f7280d0db27340851bc"
+    },
+    {
+      "NI": "ni:///sha-256;286aT5JFYi7R5D8s9vKquRG3m1_j9JPTI45DsmNJe3E",
+      "path": "reproduce/C01-r1/check.py",
+      "sha256": "dbce9a4f9245622ed1e43f2cf6f2aab911b79b5fe3f493d3238e43b263497b71"
+    },
+    {
+      "NI": "ni:///sha-256;wfqQ1iam9dEM7sCGdBsSaWYGkje5jjvhuFWVtcQdfKI",
+      "path": "evidence/original/D01/check.log",
+      "sha256": "c1fa90d626a6f5d10ceec086741b126966069237b98e3be1b85595b5c41d7ca2"
+    },
+    {
+      "NI": "ni:///sha-256;wfqQ1iam9dEM7sCGdBsSaWYGkje5jjvhuFWVtcQdfKI",
+      "path": "evidence/original/D01/check_results.json",
+      "sha256": "c1fa90d626a6f5d10ceec086741b126966069237b98e3be1b85595b5c41d7ca2"
+    },
+    {
+      "NI": "ni:///sha-256;wfqQ1iam9dEM7sCGdBsSaWYGkje5jjvhuFWVtcQdfKI",
+      "path": "evidence/replay/D01/check.log",
+      "sha256": "c1fa90d626a6f5d10ceec086741b126966069237b98e3be1b85595b5c41d7ca2"
+    },
+    {
+      "NI": "ni:///sha-256;wfqQ1iam9dEM7sCGdBsSaWYGkje5jjvhuFWVtcQdfKI",
+      "path": "evidence/replay/D01/check_results.json",
+      "sha256": "c1fa90d626a6f5d10ceec086741b126966069237b98e3be1b85595b5c41d7ca2"
+    },
+    {
+      "NI": "ni:///sha-256;C9t4s6eztad63QPvNADLrjrnPEsbqxpAnqRiCqCr50Y",
+      "path": "reproduce/D01/check.py",
+      "sha256": "0bdb78b3a7b3b5a77add03ef3400cbae3ae73c4b1bab1a409ea4620aa0abe746"
+    }
+  ],
+  "both_exit_codes": 0,
+  "byte_equal_json_and_logs": {
+    "C01-r1": true,
+    "D01": true
+  },
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0"
+  },
+  "method": "ni:///sha-256;ktqLgoQIgiBVs9VatYJeC2rJWtI_sCQnhAOuwePD-Xc",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "scope": "Actual source checks, not proof review or universal proof"
+}

@@ -1,0 +1,40 @@
+# D01 limited increment: signed-center nuclear norm certificate
+
+This is an independent new consequence of the reconstructed C01 reflection identities, not a replacement for the C01 all-parity pencil bound and not a priority claim. In exactly the common contract of review.md A-B, let r>=1, p be the number of theta swaps, C,J symmetric unweighted and signed-center reflection matrices of the same bounded half probes, with |h|<=1. Define descending eigenvalues c_1>=...>=c_r of C, j_1>=...>=j_r of J. Put p0=min(p,r), l=r-p0, and
+
+ S_p(J) = sum_{i=p0+1}^r (j_i)_+ + sum_{i=1}^{r-p0} (-j_i)_+,
+ B_p(C) = sum_{i=1}^l c_i,
+ x_p = [S_p(J)-B_p(C)]_+/(2r).
+
+Empty sums are zero. The two sums remove the p0 largest positive and the p0 most negative directions, respectively; if fewer than p0 exist in one sign all of that sign is removed. For every realizing chain and prescribed even reversal contract,
+
+ **T sigma_theta >= phi(x_p), phi(x)=2 sqrt(x) atanh sqrt(x) >= 2x.**
+
+Here x_p<=1 necessarily for a realizable law; phi(1)=infty, x_p>1 certifies infeasibility within the contract. This is an additional bound; take max with C01 spectral and pencil certificates. No general optimum in p or in norm constants asserted.
+
+## Proof
+
+Use the same M,H0 and odd projection V_- as review.md B. Choose an r-by-l matrix A with orthonormal columns in ker(V_- M), possible since rank(V_-M)<=p. Set m_A=MA, h_A=H0 A, D signed-center multiplier. Then R m_A=m_A, and
+
+ tr(A^T C A)=||m_A||_F²-tr(h_A^*R h_A),
+ A^T J A=m_A^* RD m_A-h_A^* RD h_A.
+
+For any contraction K, ||X^* K X||_* <= ||X||_F² by Schatten Hölder (or trace duality: for any op-norm<=1 matrix W, |tr(W X^* K X)|<=||XW||_F||KX||_F<=||X||_F²). Consequently
+
+ ||A^T J A||_* <= ||m_A||_F²+||h_A||_F²
+ <= tr(A^T C A)+2||h_A||_F².
+
+Cauchy interlacing gives j_i>=mu_i>=j_(i+p0) for compression eigenvalues mu_i, i=1..l. Summing their positive and negative parts yields ||A^T J A||_*>=S_p(J), including cases where either tail is empty. Ky Fan variational sum gives tr(A^T C A)<=B_p(C). Since ||h_A||_F²<=||H0||_F²<=r E_pi t_x², we get E_pi t_x² >= x_p. Apply the half-Jeffreys path DPI and convexity from review.md A. Done. For p>=r choose l=0; bound zero. In particular ordinary p=0 requires no eigenvalue deletion: x_0=[||J||_*-tr(C)]_+/(2r).
+
+## Explicit consequence for sharp family
+
+On the inner r=k-2 probes of C01, C=0, J=gamma times reversal permutation on r coordinates, gamma=eta^k lambda^(k-1)>0. Its positive and negative counts are a=ceil(r/2), b=floor(r/2). Thus x_p=gamma[(a-p)_++(b-p)_+]/(2r). For ordinary reversal p=0,
+
+ T sigma_id >= 2 sqrt(gamma/2) atanh sqrt(gamma/2) >= gamma,
+ T=r=k-2.
+
+The source pencil certificate at p=0 is T sigma_id>=gamma²/r. Our bound is linear rather than quadratic in gamma; for small lambda it is strictly stronger than that displayed pencil bound. It does not necessarily dominate all other observables or the original classification/center spectral-tail method. For p high enough to delete both signs, this new bound vanishes even when p<r, so the old pencil remains necessary to detect the remaining parity obstruction. This is why the two bounds are complementary.
+
+For k=3, r=T=1, gamma=eta³ lambda². The explicit C01 positive presentation with all-even ordinary contract has sigma_id=Theta(lambda²), while every exact finite stationary passive realization obeys sigma_id>=gamma. Hence the infimum ordinary path-KL rate among ALL exact finite stationary passive HMM realizations on that same clock is Theta(lambda²) as lambda->0 for fixed eta>0, even without bounding hidden state counts or calibrating the competing sensor. This is an order-sharp architecture-independent floor for this one family. No exact coefficient or attainment at the infimum asserted. In k>3 the lower order lambda^(k-1) and known upper lambda² differ; no claim of sharp minimum. Generalized equilibrium can have zero rate using theta with k-2 swaps. Observed reversal KL is exactly zero for all parameters.
+
+The improvement uses elementary compression and nuclear norm inequalities; it may be obtainable from related reflection negativity arguments. No assertion of global novelty. This was the only additional theoretical branch pursued.

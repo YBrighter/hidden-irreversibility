@@ -1,0 +1,11 @@
+{
+  "catalogs": [
+    {
+      "path": "catalog.json",
+      "purpose": "Closed public selection",
+      "sha256": "01a1035f7200b46a9b221bc559223bc2b7dc83ca28ed261a9519e9a246b16d75"
+    }
+  ],
+  "format": "ans-discovery/0.1",
+  "handoff": "README.md"
+}

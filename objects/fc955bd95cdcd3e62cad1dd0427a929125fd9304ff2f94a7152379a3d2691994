@@ -1,0 +1,24 @@
+{
+  "body": {
+    "content": "ni:///sha-256;AL-a9lLzOKwavUPf41oVNN9Sb_-eZaGfZksAsZIe3Fs",
+    "mediaType": "text/markdown",
+    "scope": "有限平稳被动状态发射、给定偶传感器及物理奇偶反演；解析候选",
+    "source": {
+      "access": "available",
+      "locator": "research/pencil.md"
+    },
+    "title": "反射矩阵铅笔与奇偶交换资源—路径KL联合下界"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;AL-a9lLzOKwavUPf41oVNN9Sb_-eZaGfZksAsZIe3Fs",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;r59i7QU27QTjkA5qwG_eutOcEq7YIdU1ZoRcktKDuBY",
+      "kind": "record"
+    }
+  ]
+}

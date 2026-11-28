@@ -1,0 +1,44 @@
+{
+  "body": {
+    "content": "ni:///sha-256;wOdokX7lOXO6DvyhvdWesZb6wUuaCiVSrrjv5Xq2WoI",
+    "mediaType": "application/json",
+    "scope": "New and original identities and scoped review mapping; not a review transfer.",
+    "source": {
+      "access": "available",
+      "locator": "provenance/source-map.json"
+    },
+    "title": "R03 exact source and derivation map"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;0EyT8cdUJGxAK2a79msQa8ulWuwtQnVF6bZKxAMd9Ho",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;bk92YYfIaKWa5yxb9LC9d1dNCRjFL79ijwuLWdt2HdQ",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;heNakhwj2QhCBRuxAkR7Cm5rU0csAoFkrJktWrdJQBg",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;nJgYdru1fqXSEFgv5771Ta8b4SWuQPPPiLVJD8edpXc",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;oyh0mmVlgTO_MEENJEZqPQSecShIjNHZx4HJPSw04rs",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;rJkzDZxDhQc9i_30OImv0CtJpy5zEcGbCDI3uRmj1NA",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;wOdokX7lOXO6DvyhvdWesZb6wUuaCiVSrrjv5Xq2WoI",
+      "kind": "bytes"
+    }
+  ]
+}

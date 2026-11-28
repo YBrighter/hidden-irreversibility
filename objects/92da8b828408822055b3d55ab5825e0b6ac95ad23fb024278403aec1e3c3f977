@@ -1,0 +1,34 @@
+{
+  "body": {
+    "capabilities": [
+      "isolated temporary working directories",
+      "sanitized subprocess environment",
+      "byte comparison"
+    ],
+    "input": "The two unchanged source check scripts and pinned dependency versions",
+    "output": "Byte comparisons of results JSON and stdout to original artifacts",
+    "scope": "Re-execution, not independent review",
+    "skill": "ni:///sha-256;vk8GIofwVhfGRrCP4VR1wwq1e7SlMfjDJ0AbxRAtFs8",
+    "title": "R03 exact source-check replay"
+  },
+  "kind": "method",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;286aT5JFYi7R5D8s9vKquRG3m1_j9JPTI45DsmNJe3E",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;9zCOW2DqYmA7RY2l-tu1VhS0b7tNCDIA-izJhDCFzu8",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;C9t4s6eztad63QPvNADLrjrnPEsbqxpAnqRiCqCr50Y",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;vk8GIofwVhfGRrCP4VR1wwq1e7SlMfjDJ0AbxRAtFs8",
+      "kind": "bytes"
+    }
+  ]
+}

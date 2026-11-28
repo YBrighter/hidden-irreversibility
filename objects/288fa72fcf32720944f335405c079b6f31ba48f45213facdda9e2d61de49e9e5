@@ -1,0 +1,28 @@
+{
+  "body": {
+    "content": "ni:///sha-256;GSKaPIPseniSP6tlddkgLKtzK0p6G0IbSZNfV5VD1mk",
+    "mediaType": "text/markdown",
+    "scope": "固定二元被动 HMM 合法参数；允许不同随机传感器的广义平衡竞争者；固定简单假设对",
+    "source": {
+      "access": "available",
+      "locator": "research/family.md"
+    },
+    "title": "带噪全轨迹可逆族：奇偶资源锐界及参考判别指数"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;GSKaPIPseniSP6tlddkgLKtzK0p6G0IbSZNfV5VD1mk",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;_JVb2Vzc0-YsrR3QQnqSkSX9kwT_L5SnFSN5o9JpGZQ",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;r59i7QU27QTjkA5qwG_eutOcEq7YIdU1ZoRcktKDuBY",
+      "kind": "record"
+    }
+  ]
+}

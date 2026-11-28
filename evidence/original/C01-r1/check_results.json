@@ -1,0 +1,169 @@
+{
+  "family": [
+    {
+      "k": 3,
+      "n": 4,
+      "linear_rank": 3,
+      "parity_pairs": 1,
+      "label_pairs": [
+        0,
+        1
+      ],
+      "exact_gap_checks": 13,
+      "gamma": "27/16384",
+      "reflection_H_rank": 2,
+      "signed_midpoint_submatrix_rank": 1,
+      "ordinary_sigma_numeric": 0.007853575883778338,
+      "min_P_numeric": 0.21874999999999978
+    },
+    {
+      "k": 4,
+      "n": 6,
+      "linear_rank": 4,
+      "parity_pairs": 2,
+      "label_pairs": [
+        1,
+        1
+      ],
+      "exact_gap_checks": 40,
+      "gamma": "3/131072",
+      "reflection_H_rank": 2,
+      "signed_midpoint_submatrix_rank": 2,
+      "ordinary_sigma_numeric": 0.005301644804906055,
+      "min_P_numeric": 0.14769409161410502
+    },
+    {
+      "k": 5,
+      "n": 8,
+      "linear_rank": 5,
+      "parity_pairs": 3,
+      "label_pairs": [
+        1,
+        2
+      ],
+      "exact_gap_checks": 121,
+      "gamma": "243/1073741824",
+      "reflection_H_rank": 2,
+      "signed_midpoint_submatrix_rank": 3,
+      "ordinary_sigma_numeric": 0.003940435656331975,
+      "min_P_numeric": 0.11166322827198004
+    },
+    {
+      "k": 6,
+      "n": 10,
+      "linear_rank": 6,
+      "parity_pairs": 4,
+      "label_pairs": [
+        2,
+        2
+      ],
+      "exact_gap_checks": 364,
+      "gamma": "729/419430400000",
+      "reflection_H_rank": 2,
+      "signed_midpoint_submatrix_rank": 4,
+      "ordinary_sigma_numeric": 0.003092911819891386,
+      "min_P_numeric": 0.08997602847525382
+    },
+    {
+      "k": 7,
+      "n": 12,
+      "linear_rank": 7,
+      "parity_pairs": 5,
+      "label_pairs": [
+        2,
+        3
+      ],
+      "exact_gap_checks": 28,
+      "gamma": "3/274877906944",
+      "reflection_H_rank": 2,
+      "signed_midpoint_submatrix_rank": 5,
+      "ordinary_sigma_numeric": 0.0026254674160995257,
+      "min_P_numeric": 0.0739723823653533
+    },
+    {
+      "k": 8,
+      "n": 14,
+      "linear_rank": 8,
+      "parity_pairs": 6,
+      "label_pairs": [
+        3,
+        3
+      ],
+      "exact_gap_checks": 36,
+      "gamma": "6561/113186888059191296",
+      "reflection_H_rank": 2,
+      "signed_midpoint_submatrix_rank": 6,
+      "ordinary_sigma_numeric": 0.0022316878740225804,
+      "min_P_numeric": 0.06406091724344179
+    },
+    {
+      "k": 9,
+      "n": 16,
+      "linear_rank": 9,
+      "parity_pairs": 7,
+      "label_pairs": [
+        3,
+        4
+      ],
+      "exact_gap_checks": 45,
+      "gamma": "19683/73786976294838206464",
+      "reflection_H_rank": 2,
+      "signed_midpoint_submatrix_rank": 7,
+      "ordinary_sigma_numeric": 0.0019510477417794725,
+      "min_P_numeric": 0.056419500169925085
+    },
+    {
+      "k": 10,
+      "n": 18,
+      "linear_rank": 10,
+      "parity_pairs": 8,
+      "label_pairs": [
+        4,
+        4
+      ],
+      "exact_gap_checks": 55,
+      "gamma": "1/923378661099307008",
+      "reflection_H_rank": 2,
+      "signed_midpoint_submatrix_rank": 8,
+      "ordinary_sigma_numeric": 0.0017438287274068659,
+      "min_P_numeric": 0.050367181603312175
+    }
+  ],
+  "B03_comparator": [
+    {
+      "n": 3,
+      "ell": 4,
+      "short_moments": 4,
+      "witness": "-51/21296000"
+    },
+    {
+      "n": 4,
+      "ell": 6,
+      "short_moments": 16,
+      "witness": "-51/164916224000"
+    },
+    {
+      "n": 5,
+      "ell": 8,
+      "short_moments": 64,
+      "witness": "-51/1277111238656000"
+    },
+    {
+      "n": 6,
+      "ell": 10,
+      "short_moments": 256,
+      "witness": "-51/9889949432152064000"
+    },
+    {
+      "n": 7,
+      "ell": 12,
+      "short_moments": 1024,
+      "witness": "-51/76587768402585583616000"
+    }
+  ],
+  "spectral_bound_numeric": {
+    "cases": 2820,
+    "min_slack": 0.00012763372346400728,
+    "scope": "abstract conditional distributions, not Markov trajectories; float checks only"
+  }
+}

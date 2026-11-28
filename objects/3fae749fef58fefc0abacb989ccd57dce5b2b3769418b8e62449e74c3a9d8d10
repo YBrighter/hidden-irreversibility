@@ -1,0 +1,9 @@
+---
+name: d01-reflection-proof-audit
+description: Verify fixed finite stationary passive HMM reflection and parity-resource results, then test exact finite examples and input closure. Not a physical or priority verification method.
+---
+# Procedure
+1. With the authorized fixed raw lock, coordinator receipt and C01-r1 bundle, clone without executing source programs, checkout the specified main commit, run git fsck strict, and invoke `python research/verify_input.py SOURCE_CLONE RAW_INPUT_DIRECTORY OUTPUT_DIRECTORY` to match bytes, catalog/NI/roles/closure, nested raw catalogs, exact targets and prior receipts. Confirm Library version metadata separately. Do not read other tasks' science.
+2. Reconstruct the mathematical argument by conditional factorization on the common midpoint, path DPI for one fixed pi-preserving involution, indefinite form signature, exact sparse shift, all-history reset renewal, and reset extraction. Review each target independently of prior acceptance labels. For CT stochastic samples handle zero Poisson-count composite emission explicitly.
+3. `python research/check.py` (Python 3.13.5, SymPy 1.14.0, NumPy 2.3.5 in observed environment) regenerates finite exact checks and separate numerical diagnostics. No prior program execution. Compare exact fractions and identities, not floating diagnostics as proof.
+4. For the bounded-probe nuclear-norm increment, compress to a subspace killing the odd part of M, use nuclear-norm/trace inequalities and eigenvalue interlacing; compare to C01 certificate. Document actual contracts, finite vs universal evidence, remaining unknowns.

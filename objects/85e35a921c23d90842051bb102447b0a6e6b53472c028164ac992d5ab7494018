@@ -1,0 +1,32 @@
+{
+  "body": {
+    "content": "ni:///sha-256;ZOsNQ6ZbrppRTdxo6FB4ewFV6tEcAzOLQTYzPDjkuSQ",
+    "mediaType": "text/markdown",
+    "scope": "反射铅笔、带噪锐例、正概率倍增三目标；数学正确性；CT随机传感器零步长补充",
+    "source": {
+      "access": "available",
+      "locator": "research/review.md"
+    },
+    "title": "D01 三核心目标独立定理—假设—证明映射及CT补严"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;KI-nL88ycglE8zVAXAebbzG6SPRSE_rN2p4tYd5J6eU",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;ZOsNQ6ZbrppRTdxo6FB4ewFV6tEcAzOLQTYzPDjkuSQ",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;_JVb2Vzc0-YsrR3QQnqSkSX9kwT_L5SnFSN5o9JpGZQ",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;nONoxrHUyvvtUUJjZrQmMRBWDwhlivzhNwBJuYOgIwY",
+      "kind": "record"
+    }
+  ]
+}

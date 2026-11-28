@@ -1,0 +1,40 @@
+{
+  "body": {
+    "content": "ni:///sha-256;Wvj-hxg12nIj8E3v2E0btJ8A3tRF1iwtziPtYE14zGo",
+    "mediaType": "text/markdown",
+    "scope": "Editorial scientific restatement; finite stationary even passive sensor contract, reflection pencil, exact noisy family and positive parity dilation with D01 CT supplement; new NI, not independently reviewed as a manuscript.",
+    "source": {
+      "access": "available",
+      "locator": "paper/main.md"
+    },
+    "title": "Hidden Irreversibility and Physical Time-Reversal Resources"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;KI-nL88ycglE8zVAXAebbzG6SPRSE_rN2p4tYd5J6eU",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;Wvj-hxg12nIj8E3v2E0btJ8A3tRF1iwtziPtYE14zGo",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;_JVb2Vzc0-YsrR3QQnqSkSX9kwT_L5SnFSN5o9JpGZQ",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;heNakhwj2QhCBRuxAkR7Cm5rU0csAoFkrJktWrdJQBg",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;nONoxrHUyvvtUUJjZrQmMRBWDwhlivzhNwBJuYOgIwY",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;r59i7QU27QTjkA5qwG_eutOcEq7YIdU1ZoRcktKDuBY",
+      "kind": "record"
+    }
+  ]
+}

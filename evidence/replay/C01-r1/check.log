@@ -1,0 +1,14 @@
+family k 3 exact rank 3 parity pairs 1 gap checks 13
+family k 4 exact rank 4 parity pairs 2 gap checks 40
+family k 5 exact rank 5 parity pairs 3 gap checks 121
+family k 6 exact rank 6 parity pairs 4 gap checks 364
+family k 7 exact rank 7 parity pairs 5 gap checks 28
+family k 8 exact rank 8 parity pairs 6 gap checks 36
+family k 9 exact rank 9 parity pairs 7 gap checks 45
+family k 10 exact rank 10 parity pairs 8 gap checks 55
+B03 check n 3 short selected moments 4
+B03 check n 4 short selected moments 16
+B03 check n 5 short selected moments 64
+B03 check n 6 short selected moments 256
+B03 check n 7 short selected moments 1024
+spectral cases 2820

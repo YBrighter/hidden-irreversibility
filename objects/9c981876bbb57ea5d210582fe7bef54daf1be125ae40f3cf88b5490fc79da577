@@ -1,0 +1,54 @@
+{
+  "body": {
+    "coverage_note": "Review D; the source stochastic CT step needs composite simultaneous sensor handling; supplied proof under original hypotheses; no physical parity identification.",
+    "dimension": "scientific-correctness",
+    "evidence": [
+      "ni:///sha-256;heNakhwj2QhCBRuxAkR7Cm5rU0csAoFkrJktWrdJQBg",
+      "ni:///sha-256;YIiSu1yO8-hMpFs-oA32DjeX-pus694b5G5Ioo4bTrg"
+    ],
+    "examined": [
+      "ni:///sha-256;nONoxrHUyvvtUUJjZrQmMRBWDwhlivzhNwBJuYOgIwY"
+    ],
+    "independence": {
+      "blind": false,
+      "host_attestation": false,
+      "possible_shared_model_family": true,
+      "shared_controller": true,
+      "status": "self-reported-new-chat"
+    },
+    "method": "ni:///sha-256;zNz7Zf7YrabXRqFMkn-d2p2QSNF1A1D5rDyPdQB0FF0",
+    "outcome": "accept",
+    "reporter": {
+      "alias": "P10-D01",
+      "basis": "self-report"
+    },
+    "runtime": {
+      "configuration": null,
+      "environment": "manual mathematical proof, independent Python/SymPy rational and NumPy diagnostic code; no upstream execution",
+      "model": "GPT-6.2"
+    },
+    "scope": "strictly positive parity-equilibrium doubling for DT and positive CT rates, with zero-step stochastic-sensor clarification",
+    "session": "P10-D01/new visible independent conversation self-report",
+    "target": "ni:///sha-256;nONoxrHUyvvtUUJjZrQmMRBWDwhlivzhNwBJuYOgIwY"
+  },
+  "kind": "review",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;YIiSu1yO8-hMpFs-oA32DjeX-pus694b5G5Ioo4bTrg",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;heNakhwj2QhCBRuxAkR7Cm5rU0csAoFkrJktWrdJQBg",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;nONoxrHUyvvtUUJjZrQmMRBWDwhlivzhNwBJuYOgIwY",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;zNz7Zf7YrabXRqFMkn-d2p2QSNF1A1D5rDyPdQB0FF0",
+      "kind": "record"
+    }
+  ]
+}

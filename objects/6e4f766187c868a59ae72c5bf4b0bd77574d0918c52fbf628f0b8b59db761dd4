@@ -1,0 +1,28 @@
+{
+  "body": {
+    "content": "ni:///sha-256;A1kAr-qUA6u-SLxLNOe4NRxwRjv8raJ5hrKHY3A4G10",
+    "mediaType": "text/markdown",
+    "scope": "Editorial restatement of D01 increment; no subsequent independent review; separate candidate.",
+    "source": {
+      "access": "available",
+      "locator": "paper/appendix-nuclear-norm.md"
+    },
+    "title": "Signed-center nuclear norm certificate"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;0EyT8cdUJGxAK2a79msQa8ulWuwtQnVF6bZKxAMd9Ho",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;A1kAr-qUA6u-SLxLNOe4NRxwRjv8raJ5hrKHY3A4G10",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;IlQGJ6bbyIZC6MrA9RvWYiQUv0vGM3zDpapICk_xXe4",
+      "kind": "record"
+    }
+  ]
+}

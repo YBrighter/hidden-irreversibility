@@ -1,0 +1,32 @@
+{
+  "body": {
+    "capabilities": [
+      "path DPI and half-Jeffreys",
+      "indefinite form inertia",
+      "sparse rational shift and conditional predictor",
+      "reset decomposition including simultaneous emissions",
+      "finite exact rational and floating diagnostics"
+    ],
+    "input": "Fixed target NI, exact acquired source, explicit clock and sensor/reversal contract.",
+    "output": "Scoped proof review, independent check logs and limited additional theorem.",
+    "scope": "有限平稳DTMC/CTMC，偶被动传感器与固定反演；数学核查",
+    "skill": "ni:///sha-256;P650n-9Y_vwKusuYnM1X3OWys3aUGLjmJEnnTDqdjRA",
+    "title": "独立条件分解、反射铅笔、奇偶实现与精确复算方法"
+  },
+  "kind": "method",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;C9t4s6eztad63QPvNADLrjrnPEsbqxpAnqRiCqCr50Y",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;P650n-9Y_vwKusuYnM1X3OWys3aUGLjmJEnnTDqdjRA",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;_Hgi-D1yppB_lVW6KXAPbbHISxJb2FG80be-fWYt8VI",
+      "kind": "bytes"
+    }
+  ]
+}

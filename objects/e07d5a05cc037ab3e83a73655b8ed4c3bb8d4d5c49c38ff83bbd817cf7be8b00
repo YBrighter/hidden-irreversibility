@@ -1,0 +1,52 @@
+{
+  "body": {
+    "content": "ni:///sha-256;P0C48vGyV0wjCJA7ZoEwVOMNhPmFm1R-mw5331dAsQI",
+    "mediaType": "application/json",
+    "scope": "Actual exact-byte comparison of unchanged finite source checks",
+    "source": {
+      "access": "available",
+      "locator": "evidence/replay-summary.json"
+    },
+    "title": "R03 source check replay evidence"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;286aT5JFYi7R5D8s9vKquRG3m1_j9JPTI45DsmNJe3E",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;C9t4s6eztad63QPvNADLrjrnPEsbqxpAnqRiCqCr50Y",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;JB9pLOymITlQPOm3iXBfe-_oIsnAcsfstQaHkVBJ23o",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;P0C48vGyV0wjCJA7ZoEwVOMNhPmFm1R-mw5331dAsQI",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;YIiSu1yO8-hMpFs-oA32DjeX-pus694b5G5Ioo4bTrg",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;ddzD3n-LtuxEh0qHHEfhanBCKcuJa39ygNDbJzQIUbw",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;dgNTtiIAG2gy3TSmpFtmIbSDeYcWMNPYvPL0wz07ofI",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;ktqLgoQIgiBVs9VatYJeC2rJWtI_sCQnhAOuwePD-Xc",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;wfqQ1iam9dEM7sCGdBsSaWYGkje5jjvhuFWVtcQdfKI",
+      "kind": "bytes"
+    }
+  ]
+}

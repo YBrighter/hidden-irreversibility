@@ -1,0 +1,49 @@
+# Reflection matrix pencils: quantitative parity-resource obstruction
+
+C01 candidate theorem, self-contained proof. See contract.md for model. Fix one stationary DTMC or CTMC with a prescribed pi-preserving involution theta and an even passive sensor. Work in real H=L2(pi); R is self-adjoint unitary. Let p_theta be its negative index = number of disjoint transpositions. Fix outward half-record schedule within time T (T integer transitions for DTMC). Two halves exclude the midpoint; midpoint observation, if used, is independent given hidden midpoint. Reflection means read past outward from midpoint, future outward. Two half records conditionally independent given S0. All claims are observable in cylinders, not conditioned on an unmeasured state.
+
+## 1. Spectral-tail generalized dissipation bound
+
+Choose a finite common randomized classification of both half records into m cells, with independent classifier randomness. Write columns of F and G for conditional classification probabilities given S0=x forward under P and forward under P^theta respectively (Q analogue). G(x)=ordinary outward-past classification at theta x. Then for unnormalized observed reflected matrix C (past as rows, future columns), C=G^T R F with inner products weighted by pi; notation transpose in this proof denotes Hilbert adjoint for maps R^m->H. Define A=(C+C^T)/2, M=(F+G)/2, H0=(F-G)/2. Algebra gives
+
+ A = M^T R M - H0^T R H0.
+
+For central outcome a, put D_a multiplication by emission E(x,a) in H. It commutes with R because even sensor. Then A_a=sym(G^T R D_a F)=M^T R D_a M-H0^T R D_a H0; C_a is joint (not divided by center probability). For no center D=I. Under exact generalized DB G=F, A=C=F^T R F, so negative index <=p_theta, positive <=m_hidden-p_theta, rank <=m_hidden. If F spans H (surjective), inertia equals R's by congruence on complement of kernel. For deterministic labels D_a orthogonal projectors, use restricted H_a with indices p_a (# theta swaps within label) and n_a-p_a; if full restricted conditional span inertia gives exact p_a. For stochastic sensors p_a can overlap; never add negative indices as disjoint states. The formula gives a necessary condition not a general characterization of positive ordinary DB realization.
+
+For non-equilibrium, let N_p(A)=sum_{i>p} max(0,-lambda_i(A)), eigenvalues ordered increasingly (discard p most negative). Since R=I-2P_- with orthogonal projection onto p_theta-dimensional negative space, M^T R M=M_+^T M_+-M_-^T M_-. Also -H0^T R H0 >= -H0^T H0. Hence A >= -M_-^T M_--H0^T H0. Rank of M_-^T M_- <=p_theta. Rank-p eigenvalue interlacing (min-max on kernel of M_-) and Loewner monotonicity give lambda_{i+p}(A)>=lambda_i(-H0^T H0) for 1<=i<=m-p; sum negative parts gives
+
+ N_{p_theta}(A) <= tr(H0^T H0) = (1/4) E_pi ||F(x)-G(x)||_2^2 <= (1/2) E_pi TV(F(x),G(x))^2.
+
+The last inequality follows since positive and negative parts of a zero-sum vector each have l1 mass TV; each squared l2 norm <=TV^2. For a deterministic midpoint with budget p_a use each A_a on H_a and sum: N=sum_a N_{p_a}(A_a) obeys the same bound since the restricted squared discrepancies add. More generally stochastic center allows summing with per-center p_a equal to #swaps supported by E_a>0 (possibly overlapping); weight D_a sums to I so errors add, but budgets not additive. No-center formula uses p_theta once. Centering each A_a by subtracting outer product of the averaged marginal conditional on label, weighted by its probability, replaces M_+^T M_+ by centered covariance of its even part; the same inequalities hold (since label weight and constant R-even), though not needed here.
+
+Path DPI: D(hidden_[0,T] || theta reverse)=T sigma_theta. The reverse divergence equals it since reversal is an involution, same pi. Condition on initial hidden state and classify observed half paths, using same emission channel, to obtain
+
+ T sigma_theta >= E_pi [D(F(x)||G(x))+D(G(x)||F(x))]/2.
+
+For probabilities u,v and t=TV(u,v), binary coarse-graining at {u>v} preserves t. If Bernoulli probabilities differ by t, half-Jeffreys = t/2 log[(a+t)(1-a)/(a(1-a-t))] with 0<=a<=1-t. This is minimized at a=(1-t)/2: numerator and denominator ratio is 1+t/[a(1-a-t)] and denominator maximal there. Minimum 2t atanh(t); endpoints by limits. The function x -> 2 sqrt(x) atanh sqrt(x)=2 sum_{j>=1} x^j/(2j-1) is increasing convex on [0,1), infinity at 1, so Jensen gives the bound
+
+ **T sigma_theta >= 2 sqrt(2N) atanh sqrt(2N) >= 4N, 0<=N<=1/2.**
+
+For N=1/2 infinity convention. This is a spectral *tail* bound on generalized path KL for a specified parity budget, not observed reversal KL. It can detect irreversibility of the hidden physical dynamics despite perfect observed reversal, and interpolates ordinary (p=0) and parity-enabled models. Local scalar constant is sharp over abstract conditional mixtures at p=0: hidden two equally weighted atoms, F=( (1+t)/2,(1-t)/2) or swap; G=opposite on each. Then A has eigenvalues 1/2,-t²/2, Jeffreys=2t atanh t. This is not a claim that such conditionals can be attained by a stationary Markov path with equality in DPI, nor sharpness for p>0.
+
+## 2. Joint reflection-pencil bound: parity even when no-center matrix PSD
+
+Single-matrix negative inertia can miss a stronger obstruction. Take r bounded common real probes g_i of the outward record, |g_i|<=1, not necessarily a classification. Let F,G now denote their conditional means as above. Define C=sym(E[g_i(past)g_j(future)]) and J=sym(E[h(Y0) g_i(past)g_j(future)]) for a bounded midpoint probe |h|<=1 (scalar). In a passive sensor model let D multiply by E[h(Y0)|x], commute with R and ||D||<=1. Then
+
+ C=M^T R M-H0^T R H0, J=M^T R D M-H0^T R D H0.
+
+These are observable symmetric matrices even if the observed law itself is not reversible. No-center C and signed-center J are distinct experiments using the same half schedules. For each conditional probe, |F_i(x)-G_i(x)|<=2 TV(path laws given x), so (F_i-G_i)^2/4 <= TV². Pinsker in both orientations and averaging give ||H0||_F²<= r T sigma_theta/2. Also ||M||_F²+||H0||_F²=(||F||_F²+||G||_F²)/2<=r.
+
+Let U=ker(P_- M) in R^r, dimension >=(r-p_theta)_+. For v unit in U, R Mv=Mv and
+ ||Mv||² = v^T C v + <H0 v,R H0 v> <= ||C||op+||H0 v||².
+Then ||J v|| <= ||M||op sqrt(||C||op+||H0 v||²)+||H0||op ||H0 v|| <= sqrt[r (||C||op+2||H0 v||²)], by Cauchy and above norm bound. Put s=s_min(J); sum over orthonormal basis U when s²/r>||C||op. Combine Frobenius bounds:
+
+ **T sigma_theta >= ((r-p_theta)_+/r) [ s_min(J)^2/r - ||C||op ]_+.**
+
+No division by zero (r>=1). This new bound requires the same bounded probes and a single even midpoint weight; for an exactly isotropic pencil C=0 and J nonsingular, any equilibrium parity realization has p_theta>=r. Even with C close to zero, if p_theta<r the generalized path KL has a positive lower bound. This is stricter than applying separate inertia counts to C_a if the negative directions are shared among noisy midpoint labels. The bound is conservative, not established minimax-optimal. It is robust to observation estimation in the following deterministic sense: if norm errors in C,J bounded by eps_C,eps_J then substitute ||C_hat||+eps_C and max(0,s_min(J_hat)-eps_J). Estimation errors themselves require sample/mixing assumptions (not supplied by this algebra).
+
+For exact generalized equilibrium, if C=0 and J nonsingular on r probes, F columns independent since J=F^T R D F; their range totally isotropic for nondegenerate form R. Projection to negative eigenspace injective, so p_theta>=r. If additional q0 mutually independent forward probes give positive definite R-Gram of rank q0 and R-orthogonal to the isotropic r-dimensional span, the ambient form must have positive index >=r+q0 and total hidden states >=2r+q0 (restrict to orthogonal complement of positive span and use isotropic dimension bound). This is a joint lower bound not deduced from minimal linear word rank alone. Section family.md gives sharp equality with q0=2, in noisy stochastic observation contract. Non-generalized hidden realizations can have other state costs; this bound is only for theta equilibrium.
+
+## 3. Relation to prior mechanisms
+
+Standard ordinary equilibrium conditional iid implies Gram positivity and complete positivity for classification matrices (stronger than PSD). The trace-tail generalization uses signature and a specified physical theta, plus perturbation quantified by hidden path KL. The pencil result exploits simultaneous weighted and unweighted forms, not merely detecting one negative eigenvalue. Petkov, *Complete positivity and equilibrium realizations of reversible observations*, 2026 (web abstract and first text retrieved; no proof audit) shows that ordinary reflection positivity/CP is not sufficient for ordinary equilibrium realizability at original clock; no novelty claim for PSD obstruction or the general realization question. We do not claim CP sufficiency or classify all zero-dissipation laws with prescribed parity budget. The B02 local binary reflection bound is more specialized and may be tighter on its specific statistics; we do not replace it. C01's self-contained spectral and pencil inequalities are candidate new combinations, not independently confirmed priority.

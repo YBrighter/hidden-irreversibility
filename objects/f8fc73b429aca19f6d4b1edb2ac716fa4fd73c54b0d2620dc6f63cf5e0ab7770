@@ -1,0 +1,23 @@
+{
+  "body": {
+    "evidence": [
+      "ni:///sha-256;IlQGJ6bbyIZC6MrA9RvWYiQUv0vGM3zDpapICk_xXe4"
+    ],
+    "object": "ni:///sha-256;KI-nL88ycglE8zVAXAebbzG6SPRSE_rN2p4tYd5J6eU",
+    "predicate": "supplements",
+    "scope": "Ordinary reversal architecture-independent floor linear in gamma; k=3 order-sharp rate among exact finite passive realizations.",
+    "subject": "ni:///sha-256;IlQGJ6bbyIZC6MrA9RvWYiQUv0vGM3zDpapICk_xXe4"
+  },
+  "kind": "relation",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;IlQGJ6bbyIZC6MrA9RvWYiQUv0vGM3zDpapICk_xXe4",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;KI-nL88ycglE8zVAXAebbzG6SPRSE_rN2p4tYd5J6eU",
+      "kind": "record"
+    }
+  ]
+}

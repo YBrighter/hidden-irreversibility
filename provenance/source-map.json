@@ -1,0 +1,1867 @@
+{
+  "C01-r0_core_identity": "Original three core NI unchanged in r1; r1 is current locked snapshot.",
+  "appendix": {
+    "original_target": "ni:///sha-256;IlQGJ6bbyIZC6MrA9RvWYiQUv0vGM3zDpapICk_xXe4",
+    "payload_NI": "ni:///sha-256;A1kAr-qUA6u-SLxLNOe4NRxwRjv8raJ5hrKHY3A4G10",
+    "record_NI": "ni:///sha-256;bk92YYfIaKWa5yxb9LC9d1dNCRjFL79ijwuLWdt2HdQ",
+    "review_status": "D01 increment without subsequent independent review"
+  },
+  "ct_zero_step_proof": "ni:///sha-256;heNakhwj2QhCBRuxAkR7Cm5rU0csAoFkrJktWrdJQBg",
+  "format": "R03-scientific-source-map/0.1",
+  "lineage": {
+    "P10-A02": {
+      "bundle_bytes": 87249,
+      "bundle_sha256": "207556dc6b35622d5aea50ebbf8b8080457ad72d0711904e669a1e72ade80b22",
+      "catalogs": {
+        "catalog.json": "27532e86bc8bff3e9cc3ddf39271e1ffcd818c8ee7d458340311915f6ef5c1c2"
+      },
+      "parents": [
+        "P10-U01"
+      ],
+      "review_records": [
+        {
+          "dimension": "author-mathematical-correctness-recheck",
+          "id": "ni:///sha-256;GJaPtvAy_XrEBZG8-Dt_s25QIMTM3DZkQbTXnHHIYSI",
+          "independence": {
+            "algorithmic_recheck": "new direct augmented-row elimination, no original script execution",
+            "common_controller": "same P10 driver",
+            "independent_author": false,
+            "independent_chat": false,
+            "note": "Not a blind/independent peer review; target candidate not adopted.",
+            "same_author_chat": true
+          },
+          "name": "review-main",
+          "outcome": "partial",
+          "target": "ni:///sha-256;awLnjxs0mKK9V6fYRwuJnh-9sJC1X4L3t-RbqmDQbGw"
+        },
+        {
+          "dimension": "finite-reproducibility",
+          "id": "ni:///sha-256;EdDYwhYAbzpCmTCOa5-a-ALuCv_p0Pfu_zJJGZLD62o",
+          "independence": {
+            "algorithmic_recheck": "new direct augmented-row elimination, no original script execution",
+            "common_controller": "same P10 driver",
+            "independent_author": false,
+            "independent_chat": false,
+            "note": "Not a blind/independent peer review; target candidate not adopted.",
+            "same_author_chat": true
+          },
+          "name": "review-certificate",
+          "outcome": "partial",
+          "target": "ni:///sha-256;KW8fpwt3yQYgks0MGZVUxMDplNyJcN2XGWfa-GRsjYc"
+        },
+        {
+          "dimension": "finite-probability-bound-reproducibility",
+          "id": "ni:///sha-256;VQtXTPgkpjajbfV4NDfiK8neEVf1EgILW-37Wl4IQUI",
+          "independence": {
+            "algorithmic_recheck": "new direct augmented-row elimination, no original script execution",
+            "common_controller": "same P10 driver",
+            "independent_author": false,
+            "independent_chat": false,
+            "note": "Not a blind/independent peer review; target candidate not adopted.",
+            "same_author_chat": true
+          },
+          "name": "review-kl",
+          "outcome": "partial",
+          "target": "ni:///sha-256;Ds052UxrGB48hjpr1yRP7s7Alu-pefu2Xz8Q2cFRegU"
+        }
+      ],
+      "role": "same-author-context follow-up; not new independent Chat (explicitly disclosed in HANDOFF.md and transport)",
+      "snapshot": {
+        "commit": "087b9e725a09111f99d470d5259917ad7c488c01",
+        "ref": "refs/heads/main",
+        "tree": "98dd71e52f916f51472a3bdaa1d5a29f77ec8b06"
+      },
+      "target_entries": [
+        {
+          "id": "ni:///sha-256;-XJyxc0u0gjcveVI_U3XOs9UF8hHhca8PNSsplC0OvU",
+          "kind": "asset",
+          "name": "fixed-input-receipt",
+          "title": "固定 U01 输入取得回执"
+        },
+        {
+          "id": "ni:///sha-256;CkeS_vu-zhxuUm-W6kPMRk2GU0827qsKTgQCMofK1CY",
+          "kind": "method",
+          "name": "methods",
+          "title": "A02 作者复核与新增构造计算方法"
+        },
+        {
+          "id": "ni:///sha-256;ry-D2C2HM_HtIOb67xvMr7L5CSixLPqFiUHsSSoFrIE",
+          "kind": "asset",
+          "name": "finite-audit-evidence",
+          "title": "U01 不同算法精确复算"
+        },
+        {
+          "id": "ni:///sha-256;cTiPdKHig3EUARMDEI6An84a8Fb1cpc5g_gGr5e1jiY",
+          "kind": "asset",
+          "name": "parity-computation",
+          "title": "线性奇偶构造与重置标志精确检查"
+        },
+        {
+          "id": "ni:///sha-256;eBqBjQNDdag79deEIG6ZtnImGFfGesW3F9q9Eonlucs",
+          "kind": "asset",
+          "name": "construction-computation",
+          "title": "多片段秩与反向条件相位更新检查"
+        },
+        {
+          "id": "ni:///sha-256;amcg7171mI8Y2NgfQyUluJnbTaDlHPStiFZdRwKml2I",
+          "kind": "asset",
+          "name": "author-recheck-evidence",
+          "title": "U01 作者数学复核与精确复算说明"
+        },
+        {
+          "id": "ni:///sha-256;GJaPtvAy_XrEBZG8-Dt_s25QIMTM3DZkQbTXnHHIYSI",
+          "kind": "review",
+          "name": "review-main",
+          "title": "review-main"
+        },
+        {
+          "id": "ni:///sha-256;EdDYwhYAbzpCmTCOa5-a-ALuCv_p0Pfu_zJJGZLD62o",
+          "kind": "review",
+          "name": "review-certificate",
+          "title": "review-certificate"
+        },
+        {
+          "id": "ni:///sha-256;VQtXTPgkpjajbfV4NDfiK8neEVf1EgILW-37Wl4IQUI",
+          "kind": "review",
+          "name": "review-kl",
+          "title": "review-kl"
+        },
+        {
+          "id": "ni:///sha-256;QxnVCtx5kqbgYBXai8VmyBUZsvMzWNO4XAwEiErhNkY",
+          "kind": "asset",
+          "name": "state-complexity",
+          "title": "固定观测噪声下的指数隐状态下界"
+        },
+        {
+          "id": "ni:///sha-256;Q1ZoMdcnveV4lvWHMX5G4vMXgYriVdkI-FeA9KmD4qM",
+          "kind": "asset",
+          "name": "mixing-complexity",
+          "title": "线性混合时间下界与平稳重置指数衰减"
+        },
+        {
+          "id": "ni:///sha-256;YwaDUBhgQd9EfhiptJr_VGUXSIGnSiTDEGmzad-OtF4",
+          "kind": "asset",
+          "name": "matching-construction",
+          "title": "任意固定 BSC 的状态数—混合时间同时阶数匹配"
+        },
+        {
+          "id": "ni:///sha-256;_Hx2dTrr3CYZreDx43DiC5NRs2K28GrfK4UrOWaMCsM",
+          "kind": "asset",
+          "name": "linear-parity",
+          "title": "线性状态数的严格正率对照构造"
+        },
+        {
+          "id": "ni:///sha-256;4h-dAFXbVxWbttVYtAlrK_kJrwrmQ7u7T9bSczJuTEE",
+          "kind": "asset",
+          "name": "source-notes",
+          "title": "定向查新与 RHC 精确数学陈述"
+        },
+        {
+          "id": "ni:///sha-256;l_c426w7NgpGKHjVtV4FuykZ90a-zl_c3mdNnQigjqY",
+          "kind": "asset",
+          "name": "rhc-refinement",
+          "title": "反超收缩改进噪声系数"
+        },
+        {
+          "id": "ni:///sha-256;VV83SwbQnn-epgGFo3OwQqX3nrNNWH5H_xjiQQV4x9I",
+          "kind": "relation",
+          "name": "extends-u01",
+          "title": "A02 匹配构造对 U01 的条件性推广"
+        },
+        {
+          "id": "ni:///sha-256;vdg06MBPp5QcP_GO9EUrJ0pimXn_3mwuqeZDWXSynrE",
+          "kind": "asset",
+          "name": "summary",
+          "title": "P10-A02 主要成果与边界"
+        },
+        {
+          "id": "ni:///sha-256;KfDMLfBC2JA4jzYrOT3Kih9H9IZIm4EE8KCMVtyzuA4",
+          "kind": "asset",
+          "name": "work-receipt",
+          "title": "P10-A02 实际工作收据"
+        }
+      ]
+    },
+    "P10-A03": {
+      "bundle_bytes": 80020,
+      "bundle_sha256": "cc78b72493fe795d9f9f6eb3bcb58ae0dbe67f79273d533120feb8677c7b50f5",
+      "catalogs": {
+        "catalog.json": "7ec2e1e0797db78736500e39b9cb7095cd9a741ad485af5ca8158c7df2bd05cc",
+        "inputs/U03/catalog.json": "d7b209f554bf6a77790893d2e669b29dac7a17bf77675ff9492112c677546ddc"
+      },
+      "parents": [
+        "P10-U03"
+      ],
+      "review_records": [
+        {
+          "dimension": "mathematical correctness and applicability / evidence scope",
+          "id": "ni:///sha-256;kFHM15nhm8i0uRlcSxwIq78ik6tkYMDgYWkdIe5Mmxg",
+          "independence": {
+            "common_causes": "same user/controller, model family, task sources, original author chat; no blind or heterogeneous review",
+            "method": "fresh derivation and different self-authored matrix programs; original program not executed",
+            "relationship": "same P10-U03 author conversation, explicitly not new independent Chat"
+          },
+          "name": "review-theory",
+          "outcome": "partial",
+          "target": "ni:///sha-256;_X6u_XhLSUYFGdAGBOKUDI9zZD_OL30NUU55uKHUo0s"
+        },
+        {
+          "dimension": "mathematical correctness and applicability / evidence scope",
+          "id": "ni:///sha-256;M4gnpiOPufzKJsHCxrtKvE55Xni_DZN-PhLrPwEOaaI",
+          "independence": {
+            "common_causes": "same user/controller, model family, task sources, original author chat; no blind or heterogeneous review",
+            "method": "fresh derivation and different self-authored matrix programs; original program not executed",
+            "relationship": "same P10-U03 author conversation, explicitly not new independent Chat"
+          },
+          "name": "review-handoff",
+          "outcome": "partial",
+          "target": "ni:///sha-256;RjN8PtVlshhlwHv9iJkJ-6pTydOnUbzSLFKaIRFSypw"
+        }
+      ],
+      "role": "same-author-context follow-up; not new independent Chat (explicitly disclosed in HANDOFF.md and transport)",
+      "snapshot": {
+        "commit": "18551ba7ed6cde2bef5cdad83beabf6b8474d5ff",
+        "ref": "refs/heads/main",
+        "tree": "09c5d074983f2f57a3c318a4f93f2d3c6237fa72"
+      },
+      "target_entries": [
+        {
+          "id": "ni:///sha-256;4XpQpc_zuryPC1Yxq9dcoTL6xI6_e6Au4Gur7WpJDb8",
+          "kind": "asset",
+          "name": "intake",
+          "scope": "Mechanical intake and exact target payload readback; no scientific adoption",
+          "title": "Exact selected locked-input receipt"
+        },
+        {
+          "id": "ni:///sha-256;CviVucWhITBer0Mi4UY2IGhO_Mm-OUw3wbYugilxdgk",
+          "kind": "asset",
+          "name": "sources",
+          "scope": "Preprint CP and conditional Hankel precedents; novelty unestablished",
+          "title": "Targeted prior art and actual read scope"
+        },
+        {
+          "id": "ni:///sha-256;Yk4Zo1kQ5_gVxft94diTIMerLr66X0BRC5h0eMshAjY",
+          "kind": "method",
+          "name": "method",
+          "scope": "Finite stationary deterministic binary Markov observation; algebraic proofs and scoped finite checks",
+          "title": "Conditional rank / exact matrix and binary mixture checks"
+        },
+        {
+          "id": "ni:///sha-256;Dsiut3Jo5ABuPPfAmu756BxdeGh4MKW5TVqCpacpVx0",
+          "kind": "asset",
+          "name": "parent-rechecks",
+          "scope": "675 exact moment and 7084 word reversal assertions; 10 unequal-gap CTMC tests, author chat; first arithmetic failure retained",
+          "title": "U03 fresh finite checks"
+        },
+        {
+          "id": "ni:///sha-256;HaNvZHHR0JCFRZCVrDD0PK7uHzN3BD0RAhWDgDhFtXY",
+          "kind": "asset",
+          "name": "review-proof",
+          "scope": "A/B/C proofs, observation contract and scope; author-side same-session re-derivation",
+          "title": "U03 analytic re-derivation"
+        },
+        {
+          "id": "ni:///sha-256;-OtjNmkNCjsWKFfVT4DrdjpFt5IIivAk5-5-kOcptY4",
+          "kind": "asset",
+          "name": "new-checks",
+          "scope": "2277 moment, 2992 reversal assertions; 18 model conditional ranks, 2000 mixtures, 1000 sharp mixtures, finite chi-square enumeration",
+          "title": "New model, rank, and optimality computation"
+        },
+        {
+          "id": "ni:///sha-256;99A6aymvOGpGzJ5H29aANtqRs5o_PwlCi_QFIUSTPWQ",
+          "kind": "asset",
+          "name": "new-theorems",
+          "scope": "Candidate D/E/F/H: self-contained constructive sharpness, local mixture optimum and bounded simple-hypothesis cost; no adoption",
+          "title": "Sharp 2k−2 state barrier, optimal local binary witness and independent-window sample cost"
+        },
+        {
+          "id": "ni:///sha-256;kFHM15nhm8i0uRlcSxwIq78ik6tkYMDgYWkdIe5Mmxg",
+          "kind": "review",
+          "name": "review-theory",
+          "scope": "Mathematical correctness and explicit applicability of A/B/C in the stated finite stationary even-state model",
+          "title": "Author-side scoped recheck of theory"
+        },
+        {
+          "id": "ni:///sha-256;M4gnpiOPufzKJsHCxrtKvE55Xni_DZN-PhLrPwEOaaI",
+          "kind": "review",
+          "name": "review-handoff",
+          "scope": "Accuracy and scoped evidence of candidate handoff",
+          "title": "Author-side scoped recheck of handoff"
+        },
+        {
+          "id": "ni:///sha-256;qmN--Katcz8iEQ_r1WuONshrNnIrrVJMFp1aP2ZZhMY",
+          "kind": "relation",
+          "name": "supplements-U03",
+          "scope": "Same binary fair-refresh low-order barrier, stricter minimal complexity and local binary bound; not same full observed law",
+          "title": "New sharp construction and witness supplement U03"
+        },
+        {
+          "id": "ni:///sha-256;r56mVCl85aY_Qa7LKMkpR3iCfgk7vwrR1uJsUSjbSOc",
+          "kind": "asset",
+          "name": "handoff",
+          "scope": "Private candidate research and limitations; no independent reviewer status",
+          "title": "A03 candidate handoff"
+        },
+        {
+          "id": "ni:///sha-256;wkTJ1wMOubCnDXuidqAfV35jwPN2z_PYD2caYF_hHRk",
+          "kind": "asset",
+          "name": "work-receipt",
+          "scope": "Exact run/actor/input/limits; same conversation, candidate",
+          "title": "Actual A03 work receipt"
+        }
+      ]
+    },
+    "P10-A04": {
+      "bundle_bytes": 65995,
+      "bundle_sha256": "b113f3f25d98f775591b8645f727b6be24159216475e8ec06edd597ecbc90c93",
+      "catalogs": {
+        "catalog.json": "c7179f2c2f666bb2e3651afc261e24f5379c5a2a87a955b2eb345672002f69ed",
+        "upstream/P10-U04/catalog.json": "d70a72856fb12777f11548c5778ef376b333ba248d5ea1fc48f508cdeeafc60c"
+      },
+      "parents": [
+        "P10-U04"
+      ],
+      "review_records": [
+        {
+          "dimension": "mathematical correctness (author-side reconstruction, not independence or novelty)",
+          "id": "ni:///sha-256;AWYtUP2h3zSA44LRpmAApZv9JjU8-hGFxicnezdZ4Fc",
+          "independence": {
+            "independent": false,
+            "reason": "same original author conversation and project owner; newly written code and alternative derivation are methodological checks only"
+          },
+          "name": "witness-review",
+          "outcome": "partial",
+          "target": "ni:///sha-256;E29jmDp_aQOe7guiiX5gx-B0mg3CaBMzdJuloMNWFSE"
+        },
+        {
+          "dimension": "mathematical correctness (author-side reconstruction, not independence or novelty)",
+          "id": "ni:///sha-256;1VHYWozjTQ05wFKN4RkahxxCV0VMKT3NLsHlX3AmvPQ",
+          "independence": {
+            "independent": false,
+            "reason": "same original author conversation and project owner; newly written code and alternative derivation are methodological checks only"
+          },
+          "name": "family-review",
+          "outcome": "partial",
+          "target": "ni:///sha-256;3tGemF8yoKYHN9Hmmv1TGdEVVu5w6HFtR2US_b-QzGU"
+        },
+        {
+          "dimension": "mathematical correctness (author-side reconstruction, not independence or novelty)",
+          "id": "ni:///sha-256;_U5jdOFIguZwE3DDlEengpnO7pPNsOZkcX9HLmjINlQ",
+          "independence": {
+            "independent": false,
+            "reason": "same original author conversation and project owner; newly written code and alternative derivation are methodological checks only"
+          },
+          "name": "exponent-review",
+          "outcome": "partial",
+          "target": "ni:///sha-256;sq5u5FHyZIAU_QKAPRv8yMsxAhk0ow_qlMVeK2P9ilw"
+        }
+      ],
+      "role": "same-author-context follow-up; not new independent Chat (explicitly disclosed in HANDOFF.md and transport)",
+      "snapshot": {
+        "commit": "989b8710290b695e8de92633fc72ee44e3aacf4d",
+        "ref": "refs/heads/main",
+        "tree": "4cef95de686cb01cb4b6f1c73608b746a0e1f127"
+      },
+      "target_entries": [
+        {
+          "id": "ni:///sha-256;66a6mkB0p-OI7KGtmK6TzXqnIQNX7Ee9-RxWyLJEUYQ",
+          "kind": "asset",
+          "name": "input-acquisition",
+          "title": "Exact A04 input acquisition and readback receipt"
+        },
+        {
+          "id": "ni:///sha-256;DuQ4t4_1yWKaAJyhNPzp0fopN8DXp8XPgQdkvPsYSU4",
+          "kind": "method",
+          "name": "audit-method",
+          "title": "Exact author re-derivation and finite rational HMM checks"
+        },
+        {
+          "id": "ni:///sha-256;cYIUn5_foN-3Q2bwCmgfR_ncJe3Db6w_FyHtc2HaT6E",
+          "kind": "asset",
+          "name": "author-revalidation",
+          "title": "Author-side revalidation and symmetric Hankel proof"
+        },
+        {
+          "id": "ni:///sha-256;gT-4dUomjrL1fYsemgoFkEOeKRl-Yc1ocapLQlMa728",
+          "kind": "asset",
+          "name": "passive-rank-spectrum",
+          "title": "Sharp passive state-emitting reversal witness spectrum by emission rank"
+        },
+        {
+          "id": "ni:///sha-256;2vnE_1SACSHXOIEtjqgHSFzMuGDF6EKzRt_ygwwuxpo",
+          "kind": "asset",
+          "name": "reset-analytic-testing",
+          "title": "Rank-one reset analytic filtering and passive simple-testing exponent"
+        },
+        {
+          "id": "ni:///sha-256;_VJsrrsilcnmul-rAu_MhCdFlJD28acR9wSquDR8rHA",
+          "kind": "asset",
+          "name": "literature",
+          "title": "Targeted literature and novelty boundary"
+        },
+        {
+          "id": "ni:///sha-256;m1WfYr7YvylwdQLi_eY9T9Kvxh99bZ6HxsISHhWXz6k",
+          "kind": "asset",
+          "name": "exact-evidence",
+          "title": "Exact A04 enumeration and selected-filter output"
+        },
+        {
+          "id": "ni:///sha-256;AWYtUP2h3zSA44LRpmAApZv9JjU8-hGFxicnezdZ4Fc",
+          "kind": "review",
+          "name": "witness-review",
+          "title": "Author-side revalidation: 2n−2 reversal bound"
+        },
+        {
+          "id": "ni:///sha-256;1VHYWozjTQ05wFKN4RkahxxCV0VMKT3NLsHlX3AmvPQ",
+          "kind": "review",
+          "name": "family-review",
+          "title": "Author-side revalidation: Positive binary edge-emitting sharp family"
+        },
+        {
+          "id": "ni:///sha-256;_U5jdOFIguZwE3DDlEengpnO7pPNsOZkcX9HLmjINlQ",
+          "kind": "review",
+          "name": "exponent-review",
+          "title": "Author-side revalidation: Fixed-n testing exponent and irreversibility loss"
+        },
+        {
+          "id": "ni:///sha-256;H54S5HZYDrii6CsC6b8N4wnHh_HuFuuneYgZth4xhLY",
+          "kind": "asset",
+          "name": "work-receipt",
+          "title": "P10-A04 work receipt"
+        },
+        {
+          "id": "ni:///sha-256;E29jmDp_aQOe7guiiX5gx-B0mg3CaBMzdJuloMNWFSE",
+          "kind": "asset",
+          "name": "sharp-witness",
+          "title": "Reversal witness ≤ 2n−2"
+        },
+        {
+          "id": "ni:///sha-256;3tGemF8yoKYHN9Hmmv1TGdEVVu5w6HFtR2US_b-QzGU",
+          "kind": "asset",
+          "name": "extremal-family",
+          "title": "Strictly positive binary sharp family and reversible comparator"
+        },
+        {
+          "id": "ni:///sha-256;sq5u5FHyZIAU_QKAPRv8yMsxAhk0ow_qlMVeK2P9ilw",
+          "kind": "asset",
+          "name": "sample-exponent",
+          "title": "Sharp fixed-n small-signal testing exponent and irreversibility loss"
+        },
+        {
+          "id": "ni:///sha-256;ZCkOR9gT2oH14rbXOG_5DPdlRTdzVsZEb2XS4UPLu74",
+          "kind": "asset",
+          "name": "source-notes",
+          "title": "Source retrieval, bounded novelty search, and research decisions"
+        },
+        {
+          "id": "ni:///sha-256;yVE6JfsxsysiBAJp65OLSS87PdEfmD06yepAFJ-AvH4",
+          "kind": "method",
+          "name": "exact-verification",
+          "title": "Exact rational finite-family checks"
+        },
+        {
+          "id": "ni:///sha-256;FM_vUIlRpq3NHWKRiDBD1eqMeALFONS0f6hstRw2uLY",
+          "kind": "asset",
+          "name": "exact-evidence",
+          "title": "Exact enumeration and filter check outputs"
+        },
+        {
+          "id": "ni:///sha-256;xZlebGDGDDdVFTLoVSuK39OfjnIuryndIe-x4rXy2GQ",
+          "kind": "asset",
+          "name": "work-receipt",
+          "title": "P10-U04 work receipt"
+        }
+      ]
+    },
+    "P10-B01": {
+      "bundle_bytes": 130654,
+      "bundle_sha256": "4e3b542c8623663b7a623974dfa96de1ac16a94e1d81abf6318a2662ad64de3b",
+      "catalogs": {
+        "catalog.json": "b351d9010d54aca28a04adca55bf16fe56e982b63eb7bfdb04877125b7d01947"
+      },
+      "parents": [
+        "P10-A02"
+      ],
+      "review_records": [
+        {
+          "dimension": "mathematical-correctness-and-scoped-reproducibility",
+          "id": "ni:///sha-256;aIJsLrUvcGnMD-jIXZQ5CuY1lYgkLsHrJvzP7dwzdhk",
+          "independence": {
+            "blind": false,
+            "common_controller": "same P10 driver and project; possible shared model family",
+            "independent_author": "new conversation only; not independently authenticated or cross-model",
+            "independent_chat": "self-reported; no predecessor assistant response in visible current conversation",
+            "note": "Account-level context includes task titles but no prior mathematical author replies; exact session ID unavailable; no other B results read; no source programs run.",
+            "same_author_chat": false
+          },
+          "name": "review-state-complexity",
+          "outcome": "partial",
+          "target": "ni:///sha-256;QxnVCtx5kqbgYBXai8VmyBUZsvMzWNO4XAwEiErhNkY"
+        },
+        {
+          "dimension": "mathematical-correctness-and-scoped-reproducibility",
+          "id": "ni:///sha-256;aQtdR8F8dPDwzgS8qv5H_Co5Kd9l7zrXmi4UbvgwBbA",
+          "independence": {
+            "blind": false,
+            "common_controller": "same P10 driver and project; possible shared model family",
+            "independent_author": "new conversation only; not independently authenticated or cross-model",
+            "independent_chat": "self-reported; no predecessor assistant response in visible current conversation",
+            "note": "Account-level context includes task titles but no prior mathematical author replies; exact session ID unavailable; no other B results read; no source programs run.",
+            "same_author_chat": false
+          },
+          "name": "review-mixing-complexity",
+          "outcome": "partial",
+          "target": "ni:///sha-256;Q1ZoMdcnveV4lvWHMX5G4vMXgYriVdkI-FeA9KmD4qM"
+        },
+        {
+          "dimension": "mathematical-correctness-and-scoped-reproducibility",
+          "id": "ni:///sha-256;7isNWzB1fvZj8KWRgVBXJdD0BeziqnlTQXHV793KfBY",
+          "independence": {
+            "blind": false,
+            "common_controller": "same P10 driver and project; possible shared model family",
+            "independent_author": "new conversation only; not independently authenticated or cross-model",
+            "independent_chat": "self-reported; no predecessor assistant response in visible current conversation",
+            "note": "Account-level context includes task titles but no prior mathematical author replies; exact session ID unavailable; no other B results read; no source programs run.",
+            "same_author_chat": false
+          },
+          "name": "review-matching-construction",
+          "outcome": "partial",
+          "target": "ni:///sha-256;YwaDUBhgQd9EfhiptJr_VGUXSIGnSiTDEGmzad-OtF4"
+        },
+        {
+          "dimension": "mathematical-correctness-and-scoped-reproducibility",
+          "id": "ni:///sha-256;SkF_fsIJ87vOR_bnv12OtlL6FGKCjVIk3QX-aAlJHVs",
+          "independence": {
+            "blind": false,
+            "common_controller": "same P10 driver and project; possible shared model family",
+            "independent_author": "new conversation only; not independently authenticated or cross-model",
+            "independent_chat": "self-reported; no predecessor assistant response in visible current conversation",
+            "note": "Account-level context includes task titles but no prior mathematical author replies; exact session ID unavailable; no other B results read; no source programs run.",
+            "same_author_chat": false
+          },
+          "name": "review-rhc-refinement",
+          "outcome": "partial",
+          "target": "ni:///sha-256;l_c426w7NgpGKHjVtV4FuykZ90a-zl_c3mdNnQigjqY"
+        },
+        {
+          "dimension": "mathematical-correctness-and-scoped-reproducibility",
+          "id": "ni:///sha-256;uoH1uFfgi6q_NXcZNT8JOUzEXRwvmF2oa1kFiyHzjkg",
+          "independence": {
+            "blind": false,
+            "common_controller": "same P10 driver and project; possible shared model family",
+            "independent_author": "new conversation only; not independently authenticated or cross-model",
+            "independent_chat": "self-reported; no predecessor assistant response in visible current conversation",
+            "note": "Account-level context includes task titles but no prior mathematical author replies; exact session ID unavailable; no other B results read; no source programs run.",
+            "same_author_chat": false
+          },
+          "name": "review-linear-parity",
+          "outcome": "partial",
+          "target": "ni:///sha-256;_Hx2dTrr3CYZreDx43DiC5NRs2K28GrfK4UrOWaMCsM"
+        }
+      ],
+      "role": "new visible independent conversation, self-reported, nonblind and shared controller/model family; no host attestation",
+      "snapshot": {
+        "commit": "003cd10718476110b034907baa9854bed9e9f725",
+        "ref": "refs/heads/main",
+        "tree": "6f0fa474cbab4011bcfad285520bcfff6e531528"
+      },
+      "target_entries": [
+        {
+          "id": "ni:///sha-256;7J9zyMj3_AxNc8eQ2CO5sB5g9liYv13Eqw2XC-D8jxc",
+          "kind": "asset",
+          "name": "source-notes",
+          "title": "实际来源与查新边界"
+        },
+        {
+          "id": "ni:///sha-256;DvrVoJVl10U9PVQf2Gxil6wO1Q2gg8iUD-A6XgZNp3A",
+          "kind": "asset",
+          "name": "input-receipt",
+          "title": "B01固定输入实际取得与逐层核验"
+        },
+        {
+          "id": "ni:///sha-256;myf4ricr3-cwU_bIrvLDo6Tt2ECZDcldy2LhHjWHS4Q",
+          "kind": "method",
+          "name": "independent-method",
+          "title": "B01独立数学复推与异实现检查"
+        },
+        {
+          "id": "ni:///sha-256;gAzKhB0ACKaM90b30In12vC3H10SziwiDyvgKnMlBmU",
+          "kind": "asset",
+          "name": "independent-computation",
+          "title": "独立计算证据"
+        },
+        {
+          "id": "ni:///sha-256;ea6QtBibjoSuSxcsrghhB-EUzK47j4ryEbw4YyPZr0g",
+          "kind": "asset",
+          "name": "independent-rederivation",
+          "title": "五目标独立解析重建"
+        },
+        {
+          "id": "ni:///sha-256;aIJsLrUvcGnMD-jIXZQ5CuY1lYgkLsHrJvzP7dwzdhk",
+          "kind": "review",
+          "name": "review-state-complexity",
+          "title": "独立审查 state-complexity"
+        },
+        {
+          "id": "ni:///sha-256;aQtdR8F8dPDwzgS8qv5H_Co5Kd9l7zrXmi4UbvgwBbA",
+          "kind": "review",
+          "name": "review-mixing-complexity",
+          "title": "独立审查 mixing-complexity"
+        },
+        {
+          "id": "ni:///sha-256;7isNWzB1fvZj8KWRgVBXJdD0BeziqnlTQXHV793KfBY",
+          "kind": "review",
+          "name": "review-matching-construction",
+          "title": "独立审查 matching-construction"
+        },
+        {
+          "id": "ni:///sha-256;SkF_fsIJ87vOR_bnv12OtlL6FGKCjVIk3QX-aAlJHVs",
+          "kind": "review",
+          "name": "review-rhc-refinement",
+          "title": "独立审查 rhc-refinement"
+        },
+        {
+          "id": "ni:///sha-256;uoH1uFfgi6q_NXcZNT8JOUzEXRwvmF2oa1kFiyHzjkg",
+          "kind": "review",
+          "name": "review-linear-parity",
+          "title": "独立审查 linear-parity"
+        },
+        {
+          "id": "ni:///sha-256;iesN93gCqbWQG2rdNBCubIJhLTfJN_7z9-s8WWivFuU",
+          "kind": "asset",
+          "name": "sharp-finite-reversal-constant",
+          "title": "有限路径反演KL比较的精确尖锐常数"
+        },
+        {
+          "id": "ni:///sha-256;9lgTxeab112bnioa4KVI-ZoZgOKVYQC8FEFGzqUfkKo",
+          "kind": "asset",
+          "name": "fixed-mixing-exponential",
+          "title": "固定TV混合尺度下维度无关指数反演率界"
+        },
+        {
+          "id": "ni:///sha-256;29lpqGzRuiMLgFSJiEkhAubQgyB4KlWRYf_uLRBt2ds",
+          "kind": "asset",
+          "name": "unified-resource-tradeoff",
+          "title": "状态—混合—噪声统一界与固定混合指数阶匹配"
+        },
+        {
+          "id": "ni:///sha-256;n5kTYvzww38VzOUA4B1BN-ax6s0D2trB9pa5Vht9zSo",
+          "kind": "relation",
+          "name": "sharpness-extension",
+          "title": "sharpness-extension"
+        },
+        {
+          "id": "ni:///sha-256;vavuyN84XR-aD0j5XTzBbfv6QlNIluH-HlDZPrbWbQM",
+          "kind": "relation",
+          "name": "mixing-extension",
+          "title": "mixing-extension"
+        },
+        {
+          "id": "ni:///sha-256;s8ikuM0EO5NUx1_K0Pm5y4FWPg17i6YmogGwJLUIZeY",
+          "kind": "relation",
+          "name": "resource-extension",
+          "title": "resource-extension"
+        },
+        {
+          "id": "ni:///sha-256;8C_QFuT7raCBA4y6t_QvCLHfiRIQgARVIQ0K3BvjU8o",
+          "kind": "asset",
+          "name": "handoff",
+          "title": "B01 科研交接"
+        },
+        {
+          "id": "ni:///sha-256;RiVn-ORikmBIexK3EcNZKaYdYMFavBM6KcoLrNyXM4s",
+          "kind": "asset",
+          "name": "work-receipt",
+          "title": "B01实际工作收据"
+        }
+      ]
+    },
+    "P10-B02": {
+      "bundle_bytes": 115981,
+      "bundle_sha256": "631edd887f9992a4de7f68ad2bb410c71532c921882710cf7b8092d7b0f64ef4",
+      "catalogs": {
+        "catalog.json": "35858ec4ba1a1a8500deaed317383568152c7e761bade054b00325b4cd3c5d29",
+        "inputs/A03/catalog.json": "7ec2e1e0797db78736500e39b9cb7095cd9a741ad485af5ca8158c7df2bd05cc",
+        "inputs/A03/inputs/U03/catalog.json": "d7b209f554bf6a77790893d2e669b29dac7a17bf77675ff9492112c677546ddc"
+      },
+      "parents": [
+        "P10-A03"
+      ],
+      "review_records": [
+        {
+          "dimension": "mathematical correctness / applicability",
+          "id": "ni:///sha-256;GCtlVC2czlrKtBY3WDTvUXQOxWKERmlGHGSP7Kqdjrk",
+          "independence": {
+            "common_causes": "same model family, user/controller, exact nonblind inputs; no host attestation, no independent experiment or heterogeneous review",
+            "method": "Fresh mathematical derivation and independent implementation, original executable not run",
+            "relationship": "Current conversation has no visible U03/A03 author reply; self-reported new independent Chat, host session ID not available"
+          },
+          "name": "review-D-E-F-H",
+          "outcome": "partial",
+          "target": "ni:///sha-256;99A6aymvOGpGzJ5H29aANtqRs5o_PwlCi_QFIUSTPWQ"
+        }
+      ],
+      "role": "new visible independent conversation, self-reported, nonblind and shared controller/model family; no host attestation",
+      "snapshot": {
+        "commit": "c3423020464aa0e1b007448e38a2cefa4bd98b16",
+        "ref": "refs/heads/main",
+        "tree": "95586548c31b5f46f1119f5d18b7e08ded9432a8"
+      },
+      "target_entries": [
+        {
+          "id": "ni:///sha-256;Jc67xPU-jd1psRhum3O1no6Xo28KAuKc6fTmD3PWfi8",
+          "kind": "asset",
+          "name": "intake",
+          "scope": "Actual raw input and selected receipt, catalog closure and NI verification",
+          "title": "Locked A03 and exact target intake"
+        },
+        {
+          "id": "ni:///sha-256;yYs50Z5PltQL1SqsCvo-K1kZpGHVEfP9fj1lqMwQ1L0",
+          "kind": "asset",
+          "name": "sources",
+          "scope": "Fixed norms, retrieved snippets, source scopes, no priority claim",
+          "title": "Actual source and novelty limits"
+        },
+        {
+          "id": "ni:///sha-256;-qpikGIYBobjzT6N8cZFg2Fj0Jup_mGuWJOK5jlZiNM",
+          "kind": "method",
+          "name": "method",
+          "scope": "Finite stationary binary CTMC, π-preserving physical reversal, scoped numeric checks",
+          "title": "Conditional reflection rank and parity-conjugation replication"
+        },
+        {
+          "id": "ni:///sha-256;xqIs9j1fgXx-4dBN-akNjWBCfSc6-lFuOtZ5F5psxUg",
+          "kind": "asset",
+          "name": "checks",
+          "scope": "k=3..20; 1701 scaled moment, 1152 physical cylinder, 36 inertia tests; E/F diagnostics",
+          "title": "Fresh independent numerical tests and exact H swap"
+        },
+        {
+          "id": "ni:///sha-256;SEVCt0MXrQ3NtEyoVLbXlBE8S0VSPGDiE4bj8xHJP50",
+          "kind": "asset",
+          "name": "review-proof",
+          "scope": "Correctness of scoped D/E/F/H core; D4 not rerun",
+          "title": "Independent D/E/F/H re-derivation"
+        },
+        {
+          "id": "ni:///sha-256;sCzJFXPR9QSMda6J56_iT5M6vDuZzTO7XhGq20syy1E",
+          "kind": "asset",
+          "name": "parity-and-normality",
+          "scope": "New candidate P/N/quantitative proofs, all arbitrary-gap finite deterministic CTMC with stated contracts",
+          "title": "Sharp minimum physical parity pairs and normality obstruction"
+        },
+        {
+          "id": "ni:///sha-256;GCtlVC2czlrKtBY3WDTvUXQOxWKERmlGHGSP7Kqdjrk",
+          "kind": "review",
+          "name": "review-D-E-F-H",
+          "scope": "Mathematical correctness and applicability of core D/E/F/H in explicitly stated contracts",
+          "title": "Independent scoped review of A03 D/E/F/H"
+        },
+        {
+          "id": "ni:///sha-256;guifuTnIK5pbFgo-LrNZok3r9AOz0F8xRt4ktfpbCq0",
+          "kind": "relation",
+          "name": "supplements-A03",
+          "scope": "Same sharp minimal-state law now with generalized-equilibrium parity pair lower bound and explicit matching construction; new normality and bounded-rate results",
+          "title": "Parity-pair complexity supplements A03"
+        },
+        {
+          "id": "ni:///sha-256;1aHEW2TGJeQZREH4Ez_UVOkpA3pvWoo-XaR18M2M9os",
+          "kind": "asset",
+          "name": "handoff",
+          "scope": "Scoped review and separated new results, rights and gaps",
+          "title": "B02 private scientific handoff"
+        },
+        {
+          "id": "ni:///sha-256;lsEdLIBxao-JIfPR1FHWTeKkr9olF2Sp2rnUtHLlwqY",
+          "kind": "asset",
+          "name": "work-receipt",
+          "scope": "Exact work, independent scope and limits",
+          "title": "Actual B02 work receipt"
+        }
+      ]
+    },
+    "P10-B03": {
+      "bundle_bytes": 113939,
+      "bundle_sha256": "68ba11ae78141e64d1d502608b43a7d02b27cdc950200ec387a68890e85bef39",
+      "catalogs": {
+        "catalog.json": "1cb79b056bfd2e8276f337442f929c16fe8f760f3aec175118a9dca55acf9b77",
+        "upstream/P10-A04/catalog.json": "c7179f2c2f666bb2e3651afc261e24f5379c5a2a87a955b2eb345672002f69ed",
+        "upstream/P10-A04/upstream/P10-U04/catalog.json": "d70a72856fb12777f11548c5778ef376b333ba248d5ea1fc48f508cdeeafc60c"
+      },
+      "parents": [
+        "P10-A04"
+      ],
+      "review_records": [
+        {
+          "dimension": "mathematical correctness (not applicability, novelty or adoption)",
+          "id": "ni:///sha-256;bsMYNSgnMsWbAMGhZLX-rG3vM3E0T30S8tC2I6iUgZc",
+          "independence": {
+            "independent": true,
+            "limits": "same project, controller and reported GPT family, account-level context, nonblind; no host-attested session ID or cross-model independence",
+            "scope": "new visible conversation, no original U04/A04 author answer in this conversation; independently written proofs/check code"
+          },
+          "name": "rank-review",
+          "outcome": "accept",
+          "target": "ni:///sha-256;gT-4dUomjrL1fYsemgoFkEOeKRl-Yc1ocapLQlMa728"
+        },
+        {
+          "dimension": "mathematical correctness (not applicability, novelty or adoption)",
+          "id": "ni:///sha-256;GxrwB23UzABT1wusYGFqh_MLcgguvHQGis7Ttb_AWiA",
+          "independence": {
+            "independent": true,
+            "limits": "same project, controller and reported GPT family, account-level context, nonblind; no host-attested session ID or cross-model independence",
+            "scope": "new visible conversation, no original U04/A04 author answer in this conversation; independently written proofs/check code"
+          },
+          "name": "reset-review",
+          "outcome": "accept",
+          "target": "ni:///sha-256;2vnE_1SACSHXOIEtjqgHSFzMuGDF6EKzRt_ygwwuxpo"
+        },
+        {
+          "dimension": "novelty and priority",
+          "id": "ni:///sha-256;XZHWUTKjowwqEw_Cnp9dErcqowO1-2O6DVIMVUt2i1g",
+          "independence": {
+            "independent": true,
+            "limits": "same project, controller and reported GPT family, account-level context, nonblind; no host-attested session ID or cross-model independence",
+            "scope": "new visible conversation, no original U04/A04 author answer in this conversation; independently written proofs/check code"
+          },
+          "name": "rank-priority",
+          "outcome": "insufficient",
+          "target": "ni:///sha-256;gT-4dUomjrL1fYsemgoFkEOeKRl-Yc1ocapLQlMa728"
+        },
+        {
+          "dimension": "novelty and priority",
+          "id": "ni:///sha-256;myX2s9xWbzfjRIbur9V5JCFf1df5dxcJtYLHqmdRlvk",
+          "independence": {
+            "independent": true,
+            "limits": "same project, controller and reported GPT family, account-level context, nonblind; no host-attested session ID or cross-model independence",
+            "scope": "new visible conversation, no original U04/A04 author answer in this conversation; independently written proofs/check code"
+          },
+          "name": "reset-priority",
+          "outcome": "insufficient",
+          "target": "ni:///sha-256;2vnE_1SACSHXOIEtjqgHSFzMuGDF6EKzRt_ygwwuxpo"
+        }
+      ],
+      "role": "new visible independent conversation, self-reported, nonblind and shared controller/model family; no host attestation",
+      "snapshot": {
+        "commit": "dcf632e6b30a3bc4d5db5d0be72dc44f12f38cc2",
+        "ref": "refs/heads/main",
+        "tree": "3f1df5f80b10c04b2408be71bad9339a59d8c825"
+      },
+      "target_entries": [
+        {
+          "id": "ni:///sha-256;eWNkic7GFimX0Wk6VJ5_rGWXmrijSvOOfSw1PUrTvV4",
+          "kind": "asset",
+          "name": "input-acquisition",
+          "title": "Actual fixed-v0 A04 input receipt"
+        },
+        {
+          "id": "ni:///sha-256;cDkr_gNWbft29zdJvtaUpdGk1FieLZscFPj8fPGEFGQ",
+          "kind": "method",
+          "name": "independent-method",
+          "title": "Exact passive HMM mathematical and rational audit"
+        },
+        {
+          "id": "ni:///sha-256;gO3_0jXR_HcYEW3JlvwoPconyEH509GCLVftakMgxc8",
+          "kind": "asset",
+          "name": "independent-audit",
+          "title": "Independent rank spectrum and analytic reset audit"
+        },
+        {
+          "id": "ni:///sha-256;8_cSGw99Hejwb3hWQFXCDwlAxgVHn0_HdK_J0tM5zkA",
+          "kind": "asset",
+          "name": "renewal-predictor",
+          "title": "Real all-history reset-renewal predictor bound"
+        },
+        {
+          "id": "ni:///sha-256;PSOQIy_Wf27ePMXmM1DzCIIhfpd1WhXUP-V-bjDj07A",
+          "kind": "asset",
+          "name": "same-size-detailed-balance-null",
+          "title": "Same-size detailed-balanced null and optimal smaller binary null"
+        },
+        {
+          "id": "ni:///sha-256;KKFnJ0-URnXNarlpJLSba4sajVgjRWNaAfmlrk7m8Cc",
+          "kind": "asset",
+          "name": "literature-boundary",
+          "title": "Scoped HMM and automata prior art search"
+        },
+        {
+          "id": "ni:///sha-256;zvbNW0I4XcTdaMlFieDZyLHyFSpw8ry-fdCC8a_jDU4",
+          "kind": "asset",
+          "name": "new-exact-evidence",
+          "title": "Independent rational word tests and physical sanity checks"
+        },
+        {
+          "id": "ni:///sha-256;bsMYNSgnMsWbAMGhZLX-rG3vM3E0T30S8tC2I6iUgZc",
+          "kind": "review",
+          "name": "rank-review",
+          "title": "Scoped mathematical review: Passive reversal-witness rank spectrum"
+        },
+        {
+          "id": "ni:///sha-256;GxrwB23UzABT1wusYGFqh_MLcgguvHQGis7Ttb_AWiA",
+          "kind": "review",
+          "name": "reset-review",
+          "title": "Scoped mathematical review: Reset analytic testing and reversible comparator"
+        },
+        {
+          "id": "ni:///sha-256;XZHWUTKjowwqEw_Cnp9dErcqowO1-2O6DVIMVUt2i1g",
+          "kind": "review",
+          "name": "rank-priority",
+          "title": "Priority not established"
+        },
+        {
+          "id": "ni:///sha-256;myX2s9xWbzfjRIbur9V5JCFf1df5dxcJtYLHqmdRlvk",
+          "kind": "review",
+          "name": "reset-priority",
+          "title": "Priority not established"
+        },
+        {
+          "id": "ni:///sha-256;WcNlk7X5W6z3mn3mKtg7yuWu14QGc1Z-WOo5fA2BtD0",
+          "kind": "relation",
+          "name": "new-null-supplements-A04",
+          "title": "New detailed-balance null supplements A04 testing"
+        },
+        {
+          "id": "ni:///sha-256;n6JqmwOnFPtOjAn9FnwI4K-xsTav4jOhw5W7FP_17Jg",
+          "kind": "asset",
+          "name": "work-receipt",
+          "title": "B03 actual work receipt"
+        }
+      ]
+    },
+    "P10-C01": {
+      "bundle_bytes": 468425,
+      "bundle_sha256": "6507b1fcd8c97314d5b36fc31a935ca132ef21b09b05274c6675cedc1d1d106b",
+      "catalogs": {
+        "catalog.json": "368e3e468fe892f934ea5d8cd557aa85fb34bed88d5816f33a71a1bfdc9b08d6"
+      },
+      "parents": [
+        "P10-B01",
+        "P10-B02",
+        "P10-B03"
+      ],
+      "review_records": [
+        {
+          "dimension": "scientific-correctness",
+          "id": "ni:///sha-256;8VyBViSXa6XgYMH5dEURYRyWnaUHBaPf4dc7WbcCenM",
+          "independence": {
+            "blind": false,
+            "host_attestation": false,
+            "possible_shared_model_family": true,
+            "shared_controller": true,
+            "status": "self-reported-new-chat"
+          },
+          "name": "review-B-target-1",
+          "outcome": "partial",
+          "target": "ni:///sha-256;iesN93gCqbWQG2rdNBCubIJhLTfJN_7z9-s8WWivFuU"
+        },
+        {
+          "dimension": "scientific-correctness",
+          "id": "ni:///sha-256;aLlt889V4blIEV5CEj8gnKjiUZeJ6LUO1gi5WmfReJo",
+          "independence": {
+            "blind": false,
+            "host_attestation": false,
+            "possible_shared_model_family": true,
+            "shared_controller": true,
+            "status": "self-reported-new-chat"
+          },
+          "name": "review-B-target-2",
+          "outcome": "partial",
+          "target": "ni:///sha-256;9lgTxeab112bnioa4KVI-ZoZgOKVYQC8FEFGzqUfkKo"
+        },
+        {
+          "dimension": "scientific-correctness",
+          "id": "ni:///sha-256;1Wm5PTulOWY2bCY8eiKlT0RkL5EyrPVXgVL2DVl-nHY",
+          "independence": {
+            "blind": false,
+            "host_attestation": false,
+            "possible_shared_model_family": true,
+            "shared_controller": true,
+            "status": "self-reported-new-chat"
+          },
+          "name": "review-B-target-3",
+          "outcome": "partial",
+          "target": "ni:///sha-256;29lpqGzRuiMLgFSJiEkhAubQgyB4KlWRYf_uLRBt2ds"
+        },
+        {
+          "dimension": "scientific-correctness",
+          "id": "ni:///sha-256;P-1-Oew8FbEZqm6cL73UkC-sIuWXLrvg0UUxsBQicfc",
+          "independence": {
+            "blind": false,
+            "host_attestation": false,
+            "possible_shared_model_family": true,
+            "shared_controller": true,
+            "status": "self-reported-new-chat"
+          },
+          "name": "review-B-target-4",
+          "outcome": "partial",
+          "target": "ni:///sha-256;sCzJFXPR9QSMda6J56_iT5M6vDuZzTO7XhGq20syy1E"
+        },
+        {
+          "dimension": "scientific-correctness",
+          "id": "ni:///sha-256;01qh45pqFlvG_qO4S1BxuM8Z9DPoTl0J844xtl_dCpc",
+          "independence": {
+            "blind": false,
+            "host_attestation": false,
+            "possible_shared_model_family": true,
+            "shared_controller": true,
+            "status": "self-reported-new-chat"
+          },
+          "name": "review-B-target-5",
+          "outcome": "partial",
+          "target": "ni:///sha-256;8_cSGw99Hejwb3hWQFXCDwlAxgVHn0_HdK_J0tM5zkA"
+        },
+        {
+          "dimension": "scientific-correctness",
+          "id": "ni:///sha-256;1Kux4uyrW0P0slU4kKbMU1f25CADo9K-ebk3LVe1BhI",
+          "independence": {
+            "blind": false,
+            "host_attestation": false,
+            "possible_shared_model_family": true,
+            "shared_controller": true,
+            "status": "self-reported-new-chat"
+          },
+          "name": "review-B-target-6",
+          "outcome": "partial",
+          "target": "ni:///sha-256;PSOQIy_Wf27ePMXmM1DzCIIhfpd1WhXUP-V-bjDj07A"
+        }
+      ],
+      "role": "new conversation self-report, nonblind; common controller/model family possible",
+      "snapshot": {
+        "commit": "4740296b368250b7d8d61e834cfe984ab60df6bb",
+        "ref": "refs/heads/main",
+        "tree": "46ae636b8434165bbcd792f2b35a42c72d1d93ce"
+      },
+      "target_entries": [
+        {
+          "id": "ni:///sha-256;SZWI9t3GBTMTihL_PiJs7MfHOvBW2Dc9NqyWN_4Jj-M",
+          "kind": "asset",
+          "name": "exact-input-receipt",
+          "title": "精确前驱取得及镜像核验回执"
+        },
+        {
+          "id": "ni:///sha-256;r59i7QU27QTjkA5qwG_eutOcEq7YIdU1ZoRcktKDuBY",
+          "kind": "asset",
+          "name": "experimental-contract",
+          "title": "观测、物理反演、详细平衡与统计实验契约"
+        },
+        {
+          "id": "ni:///sha-256;_JVb2Vzc0-YsrR3QQnqSkSX9kwT_L5SnFSN5o9JpGZQ",
+          "kind": "asset",
+          "name": "reflection-pencil",
+          "title": "反射矩阵铅笔与奇偶交换资源—路径KL联合下界"
+        },
+        {
+          "id": "ni:///sha-256;qPudh5hxDilEkF6GQCMd_9Fddf7WJ9zDb_SMwhG7CGI",
+          "kind": "method",
+          "name": "reflection-method",
+          "title": "反射矩阵铅笔及重置构造独立验证方法"
+        },
+        {
+          "id": "ni:///sha-256;JB9pLOymITlQPOm3iXBfe-_oIsnAcsfstQaHkVBJ23o",
+          "kind": "asset",
+          "name": "independent-computational-evidence",
+          "title": "独立有理数检查与浮点诊断"
+        },
+        {
+          "id": "ni:///sha-256;1Awl3wIxEdkTC_wyUaZ0-19kGbTJE-2ZAY4XENsf2G8",
+          "kind": "asset",
+          "name": "scoped-six-target-proof-audit",
+          "title": "六项前驱关键证明独立重建及范围"
+        },
+        {
+          "id": "ni:///sha-256;KI-nL88ycglE8zVAXAebbzG6SPRSE_rN2p4tYd5J6eU",
+          "kind": "asset",
+          "name": "sharp-noisy-reversible-family",
+          "title": "带噪全轨迹可逆族：奇偶资源锐界及参考判别指数"
+        },
+        {
+          "id": "ni:///sha-256;nONoxrHUyvvtUUJjZrQmMRBWDwhlivzhNwBJuYOgIwY",
+          "kind": "asset",
+          "name": "positive-parity-equilibrium-dilation",
+          "title": "正概率可逆输出的精确奇偶平衡倍增实现"
+        },
+        {
+          "id": "ni:///sha-256;xcZwe5yDGk3Vg3F1cm9m1zL4pOhpxFlN9yzzXjqyhlE",
+          "kind": "asset",
+          "name": "bounded-literature-attribution",
+          "title": "定向文献归属与查新限制"
+        },
+        {
+          "id": "ni:///sha-256;8VyBViSXa6XgYMH5dEURYRyWnaUHBaPf4dc7WbcCenM",
+          "kind": "review",
+          "name": "review-B-target-1",
+          "title": "review-B-target-1"
+        },
+        {
+          "id": "ni:///sha-256;aLlt889V4blIEV5CEj8gnKjiUZeJ6LUO1gi5WmfReJo",
+          "kind": "review",
+          "name": "review-B-target-2",
+          "title": "review-B-target-2"
+        },
+        {
+          "id": "ni:///sha-256;1Wm5PTulOWY2bCY8eiKlT0RkL5EyrPVXgVL2DVl-nHY",
+          "kind": "review",
+          "name": "review-B-target-3",
+          "title": "review-B-target-3"
+        },
+        {
+          "id": "ni:///sha-256;P-1-Oew8FbEZqm6cL73UkC-sIuWXLrvg0UUxsBQicfc",
+          "kind": "review",
+          "name": "review-B-target-4",
+          "title": "review-B-target-4"
+        },
+        {
+          "id": "ni:///sha-256;01qh45pqFlvG_qO4S1BxuM8Z9DPoTl0J844xtl_dCpc",
+          "kind": "review",
+          "name": "review-B-target-5",
+          "title": "review-B-target-5"
+        },
+        {
+          "id": "ni:///sha-256;1Kux4uyrW0P0slU4kKbMU1f25CADo9K-ebk3LVe1BhI",
+          "kind": "review",
+          "name": "review-B-target-6",
+          "title": "review-B-target-6"
+        },
+        {
+          "id": "ni:///sha-256;NJiwXsv-Wg89hZ59IZeyqn40d_IOGh0nw1ksxb1lKnE",
+          "kind": "relation",
+          "name": "pencil-supplements-B02",
+          "title": "pencil-supplements-B02"
+        },
+        {
+          "id": "ni:///sha-256;FdrhNHK17nKum648TC3rWTaqod7d_vXV1pz9dQMyGzo",
+          "kind": "relation",
+          "name": "family-related-B01",
+          "title": "family-related-B01"
+        },
+        {
+          "id": "ni:///sha-256;IvYsDzk_b8jx52GFI-gRhc2lmRsgUf3CwcNy519vG9w",
+          "kind": "relation",
+          "name": "family-supplements-B03",
+          "title": "family-supplements-B03"
+        },
+        {
+          "id": "ni:///sha-256;NHyGrcfJULvnZj4kglbdrV9NZFhhwzYcFj18HJMQpMI",
+          "kind": "asset",
+          "name": "work-receipt",
+          "title": "C01 实际科研工作收据"
+        }
+      ]
+    },
+    "P10-C01-r1": {
+      "bundle_bytes": 475932,
+      "bundle_sha256": "a593a2a208325fde74709df54d5f73354b99438d5e83e1105afadfe5c94e3f84",
+      "catalogs": {
+        "catalog.json": "bc934423f3a7b02ee9d24102314b204b5a80c182fade46bfdc74e5ab6089c1d7"
+      },
+      "parents": [
+        "P10-C01"
+      ],
+      "review_records": [
+        {
+          "dimension": "scientific-correctness",
+          "id": "ni:///sha-256;8VyBViSXa6XgYMH5dEURYRyWnaUHBaPf4dc7WbcCenM",
+          "independence": {
+            "blind": false,
+            "host_attestation": false,
+            "possible_shared_model_family": true,
+            "shared_controller": true,
+            "status": "self-reported-new-chat"
+          },
+          "name": "review-B-target-1",
+          "outcome": "partial",
+          "target": "ni:///sha-256;iesN93gCqbWQG2rdNBCubIJhLTfJN_7z9-s8WWivFuU"
+        },
+        {
+          "dimension": "scientific-correctness",
+          "id": "ni:///sha-256;aLlt889V4blIEV5CEj8gnKjiUZeJ6LUO1gi5WmfReJo",
+          "independence": {
+            "blind": false,
+            "host_attestation": false,
+            "possible_shared_model_family": true,
+            "shared_controller": true,
+            "status": "self-reported-new-chat"
+          },
+          "name": "review-B-target-2",
+          "outcome": "partial",
+          "target": "ni:///sha-256;9lgTxeab112bnioa4KVI-ZoZgOKVYQC8FEFGzqUfkKo"
+        },
+        {
+          "dimension": "scientific-correctness",
+          "id": "ni:///sha-256;1Wm5PTulOWY2bCY8eiKlT0RkL5EyrPVXgVL2DVl-nHY",
+          "independence": {
+            "blind": false,
+            "host_attestation": false,
+            "possible_shared_model_family": true,
+            "shared_controller": true,
+            "status": "self-reported-new-chat"
+          },
+          "name": "review-B-target-3",
+          "outcome": "partial",
+          "target": "ni:///sha-256;29lpqGzRuiMLgFSJiEkhAubQgyB4KlWRYf_uLRBt2ds"
+        },
+        {
+          "dimension": "scientific-correctness",
+          "id": "ni:///sha-256;P-1-Oew8FbEZqm6cL73UkC-sIuWXLrvg0UUxsBQicfc",
+          "independence": {
+            "blind": false,
+            "host_attestation": false,
+            "possible_shared_model_family": true,
+            "shared_controller": true,
+            "status": "self-reported-new-chat"
+          },
+          "name": "review-B-target-4",
+          "outcome": "partial",
+          "target": "ni:///sha-256;sCzJFXPR9QSMda6J56_iT5M6vDuZzTO7XhGq20syy1E"
+        },
+        {
+          "dimension": "scientific-correctness",
+          "id": "ni:///sha-256;ABMFfKictPIJD00rHLlCo2NX4W99TXD-K8wC23DaF-M",
+          "independence": {
+            "blind": false,
+            "host_attestation": false,
+            "possible_shared_model_family": true,
+            "shared_controller": true,
+            "status": "self-reported-new-chat"
+          },
+          "name": "review-B-target-5",
+          "outcome": "partial",
+          "target": "ni:///sha-256;8_cSGw99Hejwb3hWQFXCDwlAxgVHn0_HdK_J0tM5zkA"
+        },
+        {
+          "dimension": "scientific-correctness",
+          "id": "ni:///sha-256;7CkuYzEV1SLsReggl6idngc1yWyDGR-tqKjWjOdJuOg",
+          "independence": {
+            "blind": false,
+            "host_attestation": false,
+            "possible_shared_model_family": true,
+            "shared_controller": true,
+            "status": "self-reported-new-chat"
+          },
+          "name": "review-B-target-6",
+          "outcome": "partial",
+          "target": "ni:///sha-256;PSOQIy_Wf27ePMXmM1DzCIIhfpd1WhXUP-V-bjDj07A"
+        }
+      ],
+      "role": "new conversation self-report, nonblind; common controller/model family possible",
+      "snapshot": {
+        "commit": "a12563f062bbe9193ced58d047fdbef4a132720e",
+        "ref": "refs/heads/main",
+        "tree": "f5c44ed41c1c15c79fe2cbc6f3f69790e03de121"
+      },
+      "target_entries": [
+        {
+          "id": "ni:///sha-256;SZWI9t3GBTMTihL_PiJs7MfHOvBW2Dc9NqyWN_4Jj-M",
+          "kind": "asset",
+          "name": "exact-input-receipt",
+          "title": "精确前驱取得及镜像核验回执"
+        },
+        {
+          "id": "ni:///sha-256;r59i7QU27QTjkA5qwG_eutOcEq7YIdU1ZoRcktKDuBY",
+          "kind": "asset",
+          "name": "experimental-contract",
+          "title": "观测、物理反演、详细平衡与统计实验契约"
+        },
+        {
+          "id": "ni:///sha-256;_JVb2Vzc0-YsrR3QQnqSkSX9kwT_L5SnFSN5o9JpGZQ",
+          "kind": "asset",
+          "name": "reflection-pencil",
+          "title": "反射矩阵铅笔与奇偶交换资源—路径KL联合下界"
+        },
+        {
+          "id": "ni:///sha-256;qPudh5hxDilEkF6GQCMd_9Fddf7WJ9zDb_SMwhG7CGI",
+          "kind": "method",
+          "name": "reflection-method",
+          "title": "反射矩阵铅笔及重置构造独立验证方法"
+        },
+        {
+          "id": "ni:///sha-256;JB9pLOymITlQPOm3iXBfe-_oIsnAcsfstQaHkVBJ23o",
+          "kind": "asset",
+          "name": "independent-computational-evidence",
+          "title": "独立有理数检查与浮点诊断"
+        },
+        {
+          "id": "ni:///sha-256;1Awl3wIxEdkTC_wyUaZ0-19kGbTJE-2ZAY4XENsf2G8",
+          "kind": "asset",
+          "name": "scoped-six-target-proof-audit",
+          "title": "六项前驱关键证明独立重建及范围"
+        },
+        {
+          "id": "ni:///sha-256;KI-nL88ycglE8zVAXAebbzG6SPRSE_rN2p4tYd5J6eU",
+          "kind": "asset",
+          "name": "sharp-noisy-reversible-family",
+          "title": "带噪全轨迹可逆族：奇偶资源锐界及参考判别指数"
+        },
+        {
+          "id": "ni:///sha-256;nONoxrHUyvvtUUJjZrQmMRBWDwhlivzhNwBJuYOgIwY",
+          "kind": "asset",
+          "name": "positive-parity-equilibrium-dilation",
+          "title": "正概率可逆输出的精确奇偶平衡倍增实现"
+        },
+        {
+          "id": "ni:///sha-256;xcZwe5yDGk3Vg3F1cm9m1zL4pOhpxFlN9yzzXjqyhlE",
+          "kind": "asset",
+          "name": "bounded-literature-attribution",
+          "title": "定向文献归属与查新限制"
+        },
+        {
+          "id": "ni:///sha-256;8VyBViSXa6XgYMH5dEURYRyWnaUHBaPf4dc7WbcCenM",
+          "kind": "review",
+          "name": "review-B-target-1",
+          "title": "review-B-target-1"
+        },
+        {
+          "id": "ni:///sha-256;aLlt889V4blIEV5CEj8gnKjiUZeJ6LUO1gi5WmfReJo",
+          "kind": "review",
+          "name": "review-B-target-2",
+          "title": "review-B-target-2"
+        },
+        {
+          "id": "ni:///sha-256;1Wm5PTulOWY2bCY8eiKlT0RkL5EyrPVXgVL2DVl-nHY",
+          "kind": "review",
+          "name": "review-B-target-3",
+          "title": "review-B-target-3"
+        },
+        {
+          "id": "ni:///sha-256;P-1-Oew8FbEZqm6cL73UkC-sIuWXLrvg0UUxsBQicfc",
+          "kind": "review",
+          "name": "review-B-target-4",
+          "title": "review-B-target-4"
+        },
+        {
+          "id": "ni:///sha-256;ABMFfKictPIJD00rHLlCo2NX4W99TXD-K8wC23DaF-M",
+          "kind": "review",
+          "name": "review-B-target-5",
+          "title": "review-B-target-5"
+        },
+        {
+          "id": "ni:///sha-256;7CkuYzEV1SLsReggl6idngc1yWyDGR-tqKjWjOdJuOg",
+          "kind": "review",
+          "name": "review-B-target-6",
+          "title": "review-B-target-6"
+        },
+        {
+          "id": "ni:///sha-256;NJiwXsv-Wg89hZ59IZeyqn40d_IOGh0nw1ksxb1lKnE",
+          "kind": "relation",
+          "name": "pencil-supplements-B02",
+          "title": "pencil-supplements-B02"
+        },
+        {
+          "id": "ni:///sha-256;FdrhNHK17nKum648TC3rWTaqod7d_vXV1pz9dQMyGzo",
+          "kind": "relation",
+          "name": "family-related-B01",
+          "title": "family-related-B01"
+        },
+        {
+          "id": "ni:///sha-256;IvYsDzk_b8jx52GFI-gRhc2lmRsgUf3CwcNy519vG9w",
+          "kind": "relation",
+          "name": "family-supplements-B03",
+          "title": "family-supplements-B03"
+        },
+        {
+          "id": "ni:///sha-256;tJbmBNVxIT53nrzHeQm_LgarXotm7dbn45vcBXspMF8",
+          "kind": "asset",
+          "name": "work-receipt",
+          "title": "C01 实际科研工作收据"
+        }
+      ]
+    },
+    "P10-D01": {
+      "bundle_bytes": 535499,
+      "bundle_sha256": "4bd6991a7080f2a074bdfc52a2f93560397d3f92bfb9069b351211e90f53f02f",
+      "catalogs": {
+        "catalog.json": "968e54fa3b4bfff22857cc7a4d609f4ca590849c4943bf2595b14f4d62f3cb8b"
+      },
+      "parents": [
+        "P10-C01-r1"
+      ],
+      "review_records": [
+        {
+          "dimension": "scientific-correctness",
+          "id": "ni:///sha-256;rJkzDZxDhQc9i_30OImv0CtJpy5zEcGbCDI3uRmj1NA",
+          "independence": {
+            "blind": false,
+            "host_attestation": false,
+            "possible_shared_model_family": true,
+            "shared_controller": true,
+            "status": "self-reported-new-chat"
+          },
+          "name": "review-C01-1",
+          "outcome": "accept",
+          "target": "ni:///sha-256;_JVb2Vzc0-YsrR3QQnqSkSX9kwT_L5SnFSN5o9JpGZQ"
+        },
+        {
+          "dimension": "scientific-correctness",
+          "id": "ni:///sha-256;oyh0mmVlgTO_MEENJEZqPQSecShIjNHZx4HJPSw04rs",
+          "independence": {
+            "blind": false,
+            "host_attestation": false,
+            "possible_shared_model_family": true,
+            "shared_controller": true,
+            "status": "self-reported-new-chat"
+          },
+          "name": "review-C01-2",
+          "outcome": "accept",
+          "target": "ni:///sha-256;KI-nL88ycglE8zVAXAebbzG6SPRSE_rN2p4tYd5J6eU"
+        },
+        {
+          "dimension": "scientific-correctness",
+          "id": "ni:///sha-256;nJgYdru1fqXSEFgv5771Ta8b4SWuQPPPiLVJD8edpXc",
+          "independence": {
+            "blind": false,
+            "host_attestation": false,
+            "possible_shared_model_family": true,
+            "shared_controller": true,
+            "status": "self-reported-new-chat"
+          },
+          "name": "review-C01-3",
+          "outcome": "accept",
+          "target": "ni:///sha-256;nONoxrHUyvvtUUJjZrQmMRBWDwhlivzhNwBJuYOgIwY"
+        }
+      ],
+      "role": "new visible conversation self-report, nonblind and shared controller/model family; no host attestation",
+      "snapshot": {
+        "commit": "6b435aa24c15f0df77df509dbcfa5618dc672a59",
+        "ref": "refs/heads/main",
+        "tree": "3bb8ad73928c5177b7cc6393a60d1ee922c5b8b1"
+      },
+      "target_entries": [
+        {
+          "id": "ni:///sha-256;95tFGTHdGIlBQ2PLNNXAI8BDceGkaDEpclwp1Eyhz8o",
+          "kind": "asset",
+          "name": "exact-input-receipt",
+          "title": "D01 精确输入与原字节取得回执"
+        },
+        {
+          "id": "ni:///sha-256;zNz7Zf7YrabXRqFMkn-d2p2QSNF1A1D5rDyPdQB0FF0",
+          "kind": "method",
+          "name": "independent-proof-and-check-method",
+          "title": "独立条件分解、反射铅笔、奇偶实现与精确复算方法"
+        },
+        {
+          "id": "ni:///sha-256;heNakhwj2QhCBRuxAkR7Cm5rU0csAoFkrJktWrdJQBg",
+          "kind": "asset",
+          "name": "independent-theorem-proof-map",
+          "title": "D01 三核心目标独立定理—假设—证明映射及CT补严"
+        },
+        {
+          "id": "ni:///sha-256;YIiSu1yO8-hMpFs-oA32DjeX-pus694b5G5Ioo4bTrg",
+          "kind": "asset",
+          "name": "independent-computational-evidence",
+          "title": "D01 新编有理数复算与浮点诊断"
+        },
+        {
+          "id": "ni:///sha-256;IlQGJ6bbyIZC6MrA9RvWYiQUv0vGM3zDpapICk_xXe4",
+          "kind": "asset",
+          "name": "signed-center-nuclear-norm-certificate",
+          "title": "签名中点核范数证书及k=3普通反演架构无关锐阶"
+        },
+        {
+          "id": "ni:///sha-256;OCBnf25Fu6weGeLUm2pAb-0C1NNP5WocOhE5EcJz0Yk",
+          "kind": "asset",
+          "name": "bounded-literature-attribution",
+          "title": "D01 定向文献对照及优先权限制"
+        },
+        {
+          "id": "ni:///sha-256;rJkzDZxDhQc9i_30OImv0CtJpy5zEcGbCDI3uRmj1NA",
+          "kind": "review",
+          "name": "review-C01-1",
+          "title": "review-C01-1"
+        },
+        {
+          "id": "ni:///sha-256;oyh0mmVlgTO_MEENJEZqPQSecShIjNHZx4HJPSw04rs",
+          "kind": "review",
+          "name": "review-C01-2",
+          "title": "review-C01-2"
+        },
+        {
+          "id": "ni:///sha-256;nJgYdru1fqXSEFgv5771Ta8b4SWuQPPPiLVJD8edpXc",
+          "kind": "review",
+          "name": "review-C01-3",
+          "title": "review-C01-3"
+        },
+        {
+          "id": "ni:///sha-256;uxWO9X-4j7wcFFKgzVzNN2sNPGxW3vbBd1ZTqcdObSU",
+          "kind": "relation",
+          "name": "increment-supplements-pencil",
+          "title": "increment-supplements-pencil"
+        },
+        {
+          "id": "ni:///sha-256;-PxztCmsoZ9tSx7bKscW-k_XPFSw0mINxvY89eCrd3A",
+          "kind": "relation",
+          "name": "increment-supplements-family",
+          "title": "increment-supplements-family"
+        },
+        {
+          "id": "ni:///sha-256;nqxmG-ETSFhfIyWh4rjTcWJS4HPTpnouXWIaABHHpiQ",
+          "kind": "relation",
+          "name": "CT-proof-supplement",
+          "title": "CT-proof-supplement"
+        },
+        {
+          "id": "ni:///sha-256;jQ1OAAI_cmbQUlRfzDjTDxcaoYBl-EX_9K9ErlISWbI",
+          "kind": "asset",
+          "name": "work-receipt",
+          "title": "D01 实际科研工作收据"
+        }
+      ]
+    },
+    "P10-U01": {
+      "bundle_bytes": 33763,
+      "bundle_sha256": "15b2fe187030f6f3a9029a26bb8f679e8d6ea9c5410ba84967d8c23fad92ee64",
+      "catalogs": {
+        "catalog.json": "7f75702bf2b6a4f1a6597b145ab46550ef63445cda63a2efd6c0a031ae743865"
+      },
+      "parents": [],
+      "review_records": [],
+      "role": "initial research",
+      "snapshot": {
+        "commit": "620d292e13e3a404ab586d48e0d97ba02af6ae40",
+        "ref": "refs/heads/main",
+        "tree": "f11f30a115f736c8a7ad49bf1a901e1721c12e99"
+      },
+      "target_entries": [
+        {
+          "id": "ni:///sha-256;hGfVPRsnRKcJ3S1oTkK5RqqiP4sibJOHKaZKe_6dTXk",
+          "kind": "method",
+          "name": "projection-method",
+          "title": "反向窗口仿射投影距离证书"
+        },
+        {
+          "id": "ni:///sha-256;KW8fpwt3yQYgks0MGZVUxMDplNyJcN2XGWfa-GRsjYc",
+          "kind": "asset",
+          "name": "finite-certificate",
+          "title": "显式五阶独立码与反向距离下界 28"
+        },
+        {
+          "id": "ni:///sha-256;z3SWUVRksg2xLf-o6gPWwA4NE5-G4wU_SY-kmqfJbao",
+          "kind": "asset",
+          "name": "small-crosscheck",
+          "title": "小实例全枚举交叉检查"
+        },
+        {
+          "id": "ni:///sha-256;Ds052UxrGB48hjpr1yRP7s7Alu-pefu2Xz8Q2cFRegU",
+          "kind": "asset",
+          "name": "finite-kl-bound",
+          "title": "有限构造的严格 KL 率下界"
+        },
+        {
+          "id": "ni:///sha-256;awLnjxs0mKK9V6fYRwuJnh-9sJC1X4L3t-RbqmDQbGw",
+          "kind": "asset",
+          "name": "hidden-time-arrow",
+          "title": "任意阶独立与非消失时间反演信息率的分离"
+        },
+        {
+          "id": "ni:///sha-256;vNS8Ul2nxuaisk8LOLSjXVuOexZuUyahrOygK00D8WE",
+          "kind": "asset",
+          "name": "work-receipt",
+          "title": "P10-U01 实际工作收据"
+        }
+      ]
+    },
+    "P10-U03": {
+      "bundle_bytes": 36036,
+      "bundle_sha256": "1edc4e7a65de432a4f377bf404cededf96cc9737df5f08c07a284bcab0be0b3b",
+      "catalogs": {
+        "catalog.json": "d7b209f554bf6a77790893d2e669b29dac7a17bf77675ff9492112c677546ddc"
+      },
+      "parents": [],
+      "review_records": [],
+      "role": "initial research",
+      "snapshot": {
+        "commit": "3084f854593777c5b8accf942307f994bb567f4e",
+        "ref": "refs/heads/main",
+        "tree": "7553d5c32860ecaf2cdce69486f2b50677376250"
+      },
+      "target_entries": [
+        {
+          "id": "ni:///sha-256;_X6u_XhLSUYFGdAGBOKUDI9zZD_OL30NUU55uKHUo0s",
+          "kind": "asset",
+          "name": "theory",
+          "scope": "Theorems A/B/C and their precise hypotheses, proof, sharp discrete example, limitations",
+          "title": "Hidden dissipation beyond low-order statistics: candidate theorem and proof"
+        },
+        {
+          "id": "ni:///sha-256;MZf4tw1aiSaUohqsFw5NMyM--GTJGKqXz0iK2YRuRB4",
+          "kind": "asset",
+          "name": "sources",
+          "scope": "Actual source scope; prior art is not hard scientific premise",
+          "title": "Provenance and targeted novelty search"
+        },
+        {
+          "id": "ni:///sha-256;RR1x-eUGlwA6aNBXgAJCSueSmA_Vv9O7UhZUrxWdAgI",
+          "kind": "method",
+          "name": "method",
+          "scope": "Stationary even-state finite hidden Markov models; proof and finite computational checks",
+          "title": "Conditional reflected-pair deficit and parity-block construction"
+        },
+        {
+          "id": "ni:///sha-256;w7vKuTLGOdA4bL-3or6OcFcGcvHSP0eaXnkhAsX_kIg",
+          "kind": "asset",
+          "name": "matrix-checks",
+          "scope": "1200 random chains, 6 ring values, 260 lower moment checks, 25 full-block windows; float tolerance only",
+          "title": "Numerical matrix checks and discrete equality examples"
+        },
+        {
+          "id": "ni:///sha-256;DVfgsc768rBnMKh7AlthHTgZ3_UESFrEaqsYKBd9jxU",
+          "kind": "asset",
+          "name": "compressed-checks",
+          "scope": "585 integer moment assertions, 18 compressed CTMC models k=3..20; finite checks not formal proof",
+          "title": "Linear-state parity-block integer and continuous checks"
+        },
+        {
+          "id": "ni:///sha-256;RjN8PtVlshhlwHv9iJkJ-6pTydOnUbzSLFKaIRFSypw",
+          "kind": "asset",
+          "name": "handoff",
+          "scope": "Primary discovery candidate, exact theorem conditions and successor guidance; unreviewed",
+          "title": "Candidate arbitrary-order observational separation and handoff"
+        },
+        {
+          "id": "ni:///sha-256;5e9yfa--cAXN9d3GjKULVRl_ummQ-2HGYJXXmSziGFo",
+          "kind": "asset",
+          "name": "work-receipt",
+          "scope": "Actual derivation, runs, read scope, actor self report, limits",
+          "title": "Author work receipt"
+        }
+      ]
+    },
+    "P10-U04": {
+      "bundle_bytes": 28061,
+      "bundle_sha256": "b5d07fd9990acdc2ca833f95b4040f5972d916200d6563e9a17fb97d3dc8d1d7",
+      "catalogs": {
+        "catalog.json": "d70a72856fb12777f11548c5778ef376b333ba248d5ea1fc48f508cdeeafc60c"
+      },
+      "parents": [],
+      "review_records": [],
+      "role": "initial research",
+      "snapshot": {
+        "commit": "12cc853171dc1c68df3dcbeaec531656d1460af4",
+        "ref": "refs/heads/main",
+        "tree": "7328be258afe5d92d9d4d86e62693f6da280249f"
+      },
+      "target_entries": [
+        {
+          "id": "ni:///sha-256;E29jmDp_aQOe7guiiX5gx-B0mg3CaBMzdJuloMNWFSE",
+          "kind": "asset",
+          "name": "sharp-witness",
+          "title": "Reversal witness ≤ 2n−2"
+        },
+        {
+          "id": "ni:///sha-256;3tGemF8yoKYHN9Hmmv1TGdEVVu5w6HFtR2US_b-QzGU",
+          "kind": "asset",
+          "name": "extremal-family",
+          "title": "Strictly positive binary sharp family and reversible comparator"
+        },
+        {
+          "id": "ni:///sha-256;sq5u5FHyZIAU_QKAPRv8yMsxAhk0ow_qlMVeK2P9ilw",
+          "kind": "asset",
+          "name": "sample-exponent",
+          "title": "Sharp fixed-n small-signal testing exponent and irreversibility loss"
+        },
+        {
+          "id": "ni:///sha-256;ZCkOR9gT2oH14rbXOG_5DPdlRTdzVsZEb2XS4UPLu74",
+          "kind": "asset",
+          "name": "source-notes",
+          "title": "Source retrieval, bounded novelty search, and research decisions"
+        },
+        {
+          "id": "ni:///sha-256;yVE6JfsxsysiBAJp65OLSS87PdEfmD06yepAFJ-AvH4",
+          "kind": "method",
+          "name": "exact-verification",
+          "title": "Exact rational finite-family checks"
+        },
+        {
+          "id": "ni:///sha-256;FM_vUIlRpq3NHWKRiDBD1eqMeALFONS0f6hstRw2uLY",
+          "kind": "asset",
+          "name": "exact-evidence",
+          "title": "Exact enumeration and filter check outputs"
+        },
+        {
+          "id": "ni:///sha-256;xZlebGDGDDdVFTLoVSuK39OfjnIuryndIe-x4rXy2GQ",
+          "kind": "asset",
+          "name": "work-receipt",
+          "title": "P10-U04 work receipt"
+        }
+      ]
+    }
+  },
+  "main": {
+    "derivation": [
+      {
+        "exact_original_review": "ni:///sha-256;rJkzDZxDhQc9i_30OImv0CtJpy5zEcGbCDI3uRmj1NA",
+        "original_target": "ni:///sha-256;_JVb2Vzc0-YsrR3QQnqSkSX9kwT_L5SnFSN5o9JpGZQ",
+        "relationship": "editorial restatement and proof integration, not transfer of review",
+        "section": "Section 2"
+      },
+      {
+        "exact_original_review": "ni:///sha-256;oyh0mmVlgTO_MEENJEZqPQSecShIjNHZx4HJPSw04rs",
+        "original_target": "ni:///sha-256;KI-nL88ycglE8zVAXAebbzG6SPRSE_rN2p4tYd5J6eU",
+        "relationship": "editorial restatement and proof integration, not transfer of review",
+        "section": "Sections 3–4"
+      },
+      {
+        "exact_original_review": "ni:///sha-256;nJgYdru1fqXSEFgv5771Ta8b4SWuQPPPiLVJD8edpXc",
+        "original_target": "ni:///sha-256;nONoxrHUyvvtUUJjZrQmMRBWDwhlivzhNwBJuYOgIwY",
+        "relationship": "editorial restatement and proof integration, not transfer of review",
+        "section": "Section 5"
+      }
+    ],
+    "payload_NI": "ni:///sha-256;Wvj-hxg12nIj8E3v2E0btJ8A3tRF1iwtziPtYE14zGo",
+    "record_NI": "ni:///sha-256;0EyT8cdUJGxAK2a79msQa8ulWuwtQnVF6bZKxAMd9Ho",
+    "review_status": "new editorial object; no independent verdict on this NI"
+  },
+  "original_native_closure": {
+    "ni:///sha-256;-PxztCmsoZ9tSx7bKscW-k_XPFSw0mINxvY89eCrd3A": {
+      "source_path": "objects/f8fc73b429aca19f6d4b1edb2ac716fa4fd73c54b0d2620dc6f63cf5e0ab7770",
+      "source_role": "record",
+      "source_task": "P10-D01"
+    },
+    "ni:///sha-256;286aT5JFYi7R5D8s9vKquRG3m1_j9JPTI45DsmNJe3E": {
+      "source_path": "objects/dbce9a4f9245622ed1e43f2cf6f2aab911b79b5fe3f493d3238e43b263497b71",
+      "source_role": "bytes",
+      "source_task": "P10-C01-r1"
+    },
+    "ni:///sha-256;2J8Yuse9nQ1ebNveAYWpcbpc78XjpGj-QPMj2TN4IGw": {
+      "source_path": "objects/d89f18bac7bd9d0d5e6cdbde0185a971ba5cefc5e3a468fe40f323d93378206c",
+      "source_role": "bytes",
+      "source_task": "P10-C01-r1"
+    },
+    "ni:///sha-256;76FSf5nVMBUZApE9GyHkDUWjOmxad3kXEd8CsHQW75o": {
+      "source_path": "objects/efa1527f99d530151902913d1b21e40d45a33a6c5a77791711df02b07416ef9a",
+      "source_role": "bytes",
+      "source_task": "P10-D01"
+    },
+    "ni:///sha-256;AL-a9lLzOKwavUPf41oVNN9Sb_-eZaGfZksAsZIe3Fs": {
+      "source_path": "objects/00bf9af652f338ac1abd43dfe35a1534df526fff9e65a19f664b00b1921edc5b",
+      "source_role": "bytes",
+      "source_task": "P10-C01-r1"
+    },
+    "ni:///sha-256;C9t4s6eztad63QPvNADLrjrnPEsbqxpAnqRiCqCr50Y": {
+      "source_path": "objects/0bdb78b3a7b3b5a77add03ef3400cbae3ae73c4b1bab1a409ea4620aa0abe746",
+      "source_role": "bytes",
+      "source_task": "P10-D01"
+    },
+    "ni:///sha-256;GSKaPIPseniSP6tlddkgLKtzK0p6G0IbSZNfV5VD1mk": {
+      "source_path": "objects/19229a3c83ec7a78923fab6575d9202cab732b4a7a1b421b49935f579543d669",
+      "source_role": "bytes",
+      "source_task": "P10-C01-r1"
+    },
+    "ni:///sha-256;IlQGJ6bbyIZC6MrA9RvWYiQUv0vGM3zDpapICk_xXe4": {
+      "source_path": "objects/22540627a6dbc88642e8cac0f51bd6622414bf4bc6337cc3a5aa480a4ff15dee",
+      "source_role": "record",
+      "source_task": "P10-D01"
+    },
+    "ni:///sha-256;JB9pLOymITlQPOm3iXBfe-_oIsnAcsfstQaHkVBJ23o": {
+      "source_path": "objects/241f692ceca62139503ce9b789705f7befe822c9c072c7ecb50687915049db7a",
+      "source_role": "record",
+      "source_task": "P10-C01-r1"
+    },
+    "ni:///sha-256;KI-nL88ycglE8zVAXAebbzG6SPRSE_rN2p4tYd5J6eU": {
+      "source_path": "objects/288fa72fcf32720944f335405c079b6f31ba48f45213facdda9e2d61de49e9e5",
+      "source_role": "record",
+      "source_task": "P10-C01-r1"
+    },
+    "ni:///sha-256;NGgh08Udq3ecJAyWoZzvkIc7vtJGcYkQeXOAzXFu2ag": {
+      "source_path": "objects/346821d3c51dab779c240c96a19cef90873bbed246718910797380cd716ed9a8",
+      "source_role": "bytes",
+      "source_task": "P10-C01-r1"
+    },
+    "ni:///sha-256;P650n-9Y_vwKusuYnM1X3OWys3aUGLjmJEnnTDqdjRA": {
+      "source_path": "objects/3fae749fef58fefc0abacb989ccd57dce5b2b3769418b8e62449e74c3a9d8d10",
+      "source_role": "bytes",
+      "source_task": "P10-D01"
+    },
+    "ni:///sha-256;YIiSu1yO8-hMpFs-oA32DjeX-pus694b5G5Ioo4bTrg": {
+      "source_path": "objects/608892bb5c8ef3e84ca45b3ea00df60e3797fa9bacebde1be46e48a28e1b4eb8",
+      "source_role": "record",
+      "source_task": "P10-D01"
+    },
+    "ni:///sha-256;ZOsNQ6ZbrppRTdxo6FB4ewFV6tEcAzOLQTYzPDjkuSQ": {
+      "source_path": "objects/64eb0d43a65bae9a514ddc68e850787b0155ead11c03338b4136333c38e4b924",
+      "source_role": "bytes",
+      "source_task": "P10-D01"
+    },
+    "ni:///sha-256;_Hgi-D1yppB_lVW6KXAPbbHISxJb2FG80be-fWYt8VI": {
+      "source_path": "objects/fc7822f83d72a6907f9555ba29700f6db1c84b125bd851bcd1b7be7d662df152",
+      "source_role": "bytes",
+      "source_task": "P10-D01"
+    },
+    "ni:///sha-256;_JVb2Vzc0-YsrR3QQnqSkSX9kwT_L5SnFSN5o9JpGZQ": {
+      "source_path": "objects/fc955bd95cdcd3e62cad1dd0427a929125fd9304ff2f94a7152379a3d2691994",
+      "source_role": "record",
+      "source_task": "P10-C01-r1"
+    },
+    "ni:///sha-256;ddzD3n-LtuxEh0qHHEfhanBCKcuJa39ygNDbJzQIUbw": {
+      "source_path": "objects/75dcc3de7f8bb6ec44874a871c47e16a704229cb896b7f7280d0db27340851bc",
+      "source_role": "bytes",
+      "source_task": "P10-C01-r1"
+    },
+    "ni:///sha-256;dgNTtiIAG2gy3TSmpFtmIbSDeYcWMNPYvPL0wz07ofI": {
+      "source_path": "objects/760353b622001b6832dd34a6a45b6621b48379871630d3d8bcf2f4c33d3ba1f2",
+      "source_role": "bytes",
+      "source_task": "P10-C01-r1"
+    },
+    "ni:///sha-256;f3EvFihmhDFAHFR6daK29NKEwTu17YjrWtqJms_L9h8": {
+      "source_path": "objects/7f712f1628668431401c547a75a2b6f4d284c13bb5ed88eb5ada899acfcbf61f",
+      "source_role": "bytes",
+      "source_task": "P10-C01-r1"
+    },
+    "ni:///sha-256;heNakhwj2QhCBRuxAkR7Cm5rU0csAoFkrJktWrdJQBg": {
+      "source_path": "objects/85e35a921c23d90842051bb102447b0a6e6b53472c028164ac992d5ab7494018",
+      "source_role": "record",
+      "source_task": "P10-D01"
+    },
+    "ni:///sha-256;nJgYdru1fqXSEFgv5771Ta8b4SWuQPPPiLVJD8edpXc": {
+      "source_path": "objects/9c981876bbb57ea5d210582fe7bef54daf1be125ae40f3cf88b5490fc79da577",
+      "source_role": "record",
+      "source_task": "P10-D01"
+    },
+    "ni:///sha-256;nONoxrHUyvvtUUJjZrQmMRBWDwhlivzhNwBJuYOgIwY": {
+      "source_path": "objects/9ce368c6b1d4cafbed51426366b4263110560f08658afce1370049b983a02306",
+      "source_role": "record",
+      "source_task": "P10-C01-r1"
+    },
+    "ni:///sha-256;nqxmG-ETSFhfIyWh4rjTcWJS4HPTpnouXWIaABHHpiQ": {
+      "source_path": "objects/9eac661be11348585f2325a1e2b8d3716252e073d3a67a2e5d621a0011c7a624",
+      "source_role": "record",
+      "source_task": "P10-D01"
+    },
+    "ni:///sha-256;oyh0mmVlgTO_MEENJEZqPQSecShIjNHZx4HJPSw04rs": {
+      "source_path": "objects/a328749a65658133bf30410d24466a3d049e7128488cd1d9c781c93d2c34e2bb",
+      "source_role": "record",
+      "source_task": "P10-D01"
+    },
+    "ni:///sha-256;qPudh5hxDilEkF6GQCMd_9Fddf7WJ9zDb_SMwhG7CGI": {
+      "source_path": "objects/a8fb9d8798710e2944905e8640231dffd15d75fed627dcc36ff48cc211bb0862",
+      "source_role": "record",
+      "source_task": "P10-C01-r1"
+    },
+    "ni:///sha-256;r59i7QU27QTjkA5qwG_eutOcEq7YIdU1ZoRcktKDuBY": {
+      "source_path": "objects/af9f62ed0536ed04e3900e6ac06fdebad39c12aed821d53566845c92d283b816",
+      "source_role": "record",
+      "source_task": "P10-C01-r1"
+    },
+    "ni:///sha-256;rJkzDZxDhQc9i_30OImv0CtJpy5zEcGbCDI3uRmj1NA": {
+      "source_path": "objects/ac99330d9c4385073d8bfdf43889afd02b49a72e7311c19b083237b919a3d4d0",
+      "source_role": "record",
+      "source_task": "P10-D01"
+    },
+    "ni:///sha-256;uxWO9X-4j7wcFFKgzVzNN2sNPGxW3vbBd1ZTqcdObSU": {
+      "source_path": "objects/bb158ef57fb88fbc1c1452a0cd5ccd376b0d3c6c56def6c1775653a9c74e6d25",
+      "source_role": "record",
+      "source_task": "P10-D01"
+    },
+    "ni:///sha-256;wfqQ1iam9dEM7sCGdBsSaWYGkje5jjvhuFWVtcQdfKI": {
+      "source_path": "objects/c1fa90d626a6f5d10ceec086741b126966069237b98e3be1b85595b5c41d7ca2",
+      "source_role": "bytes",
+      "source_task": "P10-D01"
+    },
+    "ni:///sha-256;zNz7Zf7YrabXRqFMkn-d2p2QSNF1A1D5rDyPdQB0FF0": {
+      "source_path": "objects/ccdcfb65fed8ada6d746a14c927f9dda9d9048d1750350f9ac3c8f750074145d",
+      "source_role": "record",
+      "source_task": "P10-D01"
+    }
+  },
+  "publication_gate": "No public license or upload authorized. Exact D01 review closure includes frozen verification script with one private lock file ID; see RIGHTS.md.",
+  "source_scope": "Acquired original bundles and checked byte identity, Git snapshots, nested catalogs and NI graph for all 12; exact private receipt and transport identities in external handoff. Only core scientific/review/method closure copied. Ancestor entries are historical provenance, not new accepted results. Source work receipts are retained in the external private handoff and original archives."
+}

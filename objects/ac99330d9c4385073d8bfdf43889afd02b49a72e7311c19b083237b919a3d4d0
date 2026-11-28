@@ -1,0 +1,54 @@
+{
+  "body": {
+    "coverage_note": "Review A-B; full stated mathematical hypotheses, not thermodynamic implementation or priority.",
+    "dimension": "scientific-correctness",
+    "evidence": [
+      "ni:///sha-256;heNakhwj2QhCBRuxAkR7Cm5rU0csAoFkrJktWrdJQBg",
+      "ni:///sha-256;YIiSu1yO8-hMpFs-oA32DjeX-pus694b5G5Ioo4bTrg"
+    ],
+    "examined": [
+      "ni:///sha-256;_JVb2Vzc0-YsrR3QQnqSkSX9kwT_L5SnFSN5o9JpGZQ"
+    ],
+    "independence": {
+      "blind": false,
+      "host_attestation": false,
+      "possible_shared_model_family": true,
+      "shared_controller": true,
+      "status": "self-reported-new-chat"
+    },
+    "method": "ni:///sha-256;zNz7Zf7YrabXRqFMkn-d2p2QSNF1A1D5rDyPdQB0FF0",
+    "outcome": "accept",
+    "reporter": {
+      "alias": "P10-D01",
+      "basis": "self-report"
+    },
+    "runtime": {
+      "configuration": null,
+      "environment": "manual mathematical proof, independent Python/SymPy rational and NumPy diagnostic code; no upstream execution",
+      "model": "GPT-6.2"
+    },
+    "scope": "path DPI for same involution and sensor, spectral tail, pencil inequality, isotropic plus positive subspace resource bound",
+    "session": "P10-D01/new visible independent conversation self-report",
+    "target": "ni:///sha-256;_JVb2Vzc0-YsrR3QQnqSkSX9kwT_L5SnFSN5o9JpGZQ"
+  },
+  "kind": "review",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;YIiSu1yO8-hMpFs-oA32DjeX-pus694b5G5Ioo4bTrg",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;_JVb2Vzc0-YsrR3QQnqSkSX9kwT_L5SnFSN5o9JpGZQ",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;heNakhwj2QhCBRuxAkR7Cm5rU0csAoFkrJktWrdJQBg",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;zNz7Zf7YrabXRqFMkn-d2p2QSNF1A1D5rDyPdQB0FF0",
+      "kind": "record"
+    }
+  ]
+}

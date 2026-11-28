@@ -1,0 +1,88 @@
+{
+  "family": [
+    {
+      "k": 3,
+      "selected_moments_exact": 13,
+      "rank": 3,
+      "p_min": 1,
+      "m_min": 4,
+      "pencil_exact": true
+    },
+    {
+      "k": 4,
+      "selected_moments_exact": 40,
+      "rank": 4,
+      "p_min": 2,
+      "m_min": 6,
+      "pencil_exact": true
+    },
+    {
+      "k": 5,
+      "selected_moments_exact": 121,
+      "rank": 5,
+      "p_min": 3,
+      "m_min": 8,
+      "pencil_exact": true
+    },
+    {
+      "k": 6,
+      "selected_moments_exact": 364,
+      "rank": 6,
+      "p_min": 4,
+      "m_min": 10,
+      "pencil_exact": true
+    },
+    {
+      "k": 7,
+      "selected_moments_exact": 1093,
+      "rank": 7,
+      "p_min": 5,
+      "m_min": 12,
+      "pencil_exact": true
+    },
+    {
+      "k": 8,
+      "selected_moments_exact": 3280,
+      "rank": 8,
+      "p_min": 6,
+      "m_min": 14,
+      "pencil_exact": true
+    }
+  ],
+  "physical_k3": {
+    "exact_words_checked": 1022,
+    "max_history": 9,
+    "max_predictor_abs_from_half": "1082789148573/4004320006220800",
+    "actual_parity_swap": [
+      2,
+      3
+    ],
+    "min_transition": "9/40",
+    "ordinary_DB": false,
+    "generalized_DB": true
+  },
+  "dilation": {
+    "exact_selected_gap_cylinders": 518,
+    "including_zero_gap": 348,
+    "nonuniform_pi": [
+      "1/4",
+      "1/4",
+      "1/2"
+    ],
+    "min_doubled_transition": "1/32",
+    "positive_offdiag_generator": true,
+    "CTMC_method": "Q=P-I, Q2=P2-I; exact coefficients checked through selected gaps 0,1,2, not proof of all gaps"
+  },
+  "abstract_numeric_diagnostics": {
+    "trials": 600,
+    "inequality_checks": 1800,
+    "min_TV2_minus_increment_x": 0.01803911482025225,
+    "scope": "random conditional mixtures, uniform hidden weights, not necessarily Markov realizable; floating checks only"
+  },
+  "runtime": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "sympy": "1.14.0",
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41"
+  }
+}
